@@ -1,0 +1,20 @@
+﻿method,param,dev_avg_k,dev_hit_k20_pct,dev_context_recall_pct,calibration_score
+Static Threshold,0.65,12.28,31.2,18.75,4.02
+Static Threshold,0.68,9.62,19.4,18.12,6.58
+Static Threshold,0.7,7.72,10.6,16.25,6.98
+Static Threshold,0.72,5.72,5.6,16.25,9.39
+Static Threshold,0.74,4.11,3.1,13.75,8.82
+Static Threshold,0.76,2.93,1.9,12.5,8.98
+Static Threshold,0.78,2.08,0.6,10.62,8.13
+Static Threshold,0.8,1.53,0.6,10.62,8.79
+Static Threshold,0.82,1.26,0.6,10.62,9.11
+MMed-RAG (Log-Ratio),0.005,1.49,0.6,10.0,8.21
+MMed-RAG (Log-Ratio),0.008,1.68,0.6,10.62,8.62
+MMed-RAG (Log-Ratio),0.01,1.79,0.6,11.25,9.11
+MMed-RAG (Log-Ratio),0.012,2.03,0.6,11.88,9.44
+MMed-RAG (Log-Ratio),0.015,2.67,2.5,12.5,9.29
+MMed-RAG (Log-Ratio),0.02,4.02,6.9,13.12,8.3
+MMed-RAG (Log-Ratio),0.025,5.29,11.9,13.75,7.4
+MMed-RAG (Log-Ratio),0.03,7.28,21.9,14.37,5.64
+MMed-RAG (Log-Ratio),0.04,9.89,36.9,15.62,3.76
+MMed-RAG (Log-Ratio),0.08,15.26,68.8,17.5,-0.81

@@ -1,0 +1,949 @@
+﻿question_id,interaction_id,split,question_type,domain,query
+0,e6eba802-dce9-40d8-ad24-185cac455ab7,dev,aggregation,finance,how many total layoffs in 2023?
+1,e9835ba7-3f2e-47ee-86a6-3c3b69ebc2a1,dev,aggregation,finance,can you tell me how many times the cigna group paid out dividends in 2024 q1?
+2,8ba5495e-6291-4c46-89d5-42505ad00ff0,dev,aggregation,movie,"how many films are there in the ""fast & furious"" franchise?"
+3,a0650169-0f2a-4711-ad23-631a6c7babe5,dev,aggregation,open,how many times has abigail johnson been named as one of the most powerful women in the world by forbes?
+4,6e0d7196-a7c9-4510-b07b-d28398d19b89,dev,aggregation,music,how many songs are on taylor swift's 1989 (taylor's version) album?
+5,9fdae4e0-db88-4006-aa0a-f13f709a602a,dev,aggregation,movie,how many times has frank capra won the academy award for best director?
+6,d56149ff-76a5-4f00-bdbc-705d3edc7df6,dev,aggregation,sports,how many free throw points did kristaps porzingis score in the game on 2022-09-30?
+7,0b6abab4-0ef8-4cf1-a997-1de6b4d0013a,dev,aggregation,movie,how many movies have been filmed in a single continuous take?
+8,655d2141-1090-4aab-8180-39c2aea5a724,dev,aggregation,music,how many successful bands was chris cornell in?
+9,e57f59ae-adec-40be-972f-33e0d259e0c1,dev,aggregation,open,how many times has justin bieber been named as one of the most influential people in the world by time magazine?
+10,4a2ce78b-4781-49f8-baa2-1627a88ca48b,dev,aggregation,open,how many floors (including floors both above and below ground) does the gevora hotel have?
+11,090cd764-41a9-4185-9cfc-ae9bf429e9eb,dev,aggregation,sports,how many premier league titles have chelsea won?
+12,8012748c-0d90-4950-8f9b-95bef939dad7,dev,aggregation,sports,how many turnovers has d'angelo russell had in the past 5 games?
+13,8a559ab2-014a-4246-a339-d50c6552a84f,dev,aggregation,open,how many interstate highways run through new mexico?
+14,62ef7350-8dcd-47bb-ac5d-84afeb0d4abe,dev,aggregation,sports,"how many women's grand slams since 2022 have been won by someone other than iga, sabalenka, or rybakina?"
+15,71c385c7-5c81-4035-89de-c0a326d8dff9,dev,aggregation,music,how many concerts has the band queen performed that have been released on dvd?
+16,86f03df1-8123-4710-896d-dbe7f87e34be,dev,aggregation,finance,cadiz inc. depositary shares total volume for first week in feb
+17,0166b46f-25e8-4896-b8a1-538f313d2be9,dev,aggregation,sports,how many nba championships have the boston celtics and los angeles lakers won combined?
+18,49784e6e-1633-49aa-a947-a0b9e847fab2,dev,aggregation,music,how many american music awards has taylor swift won throughout her career?
+19,255a6eac-c922-40fb-9f4d-a5052437ec39,dev,aggregation,movie,what is the title of the movie that holds the record for the most academy award wins?
+20,5eaf2776-a57e-48a3-b92c-cc29d69727d3,test,aggregation,movie,how many movies did michael bay direct?
+21,e742fef9-27ea-4aba-872d-e2df7a3e44c0,test,aggregation,music,how many songs have been released by barbra streisand since winning he/she won their first grammy?
+22,bb769975-c181-4ba8-be32-1964ae5d1337,test,aggregation,finance,what was the volume of trading for sportsman's warehouse holdings during the first week of february?
+23,d51acf5f-2439-4c3f-b024-84d144801abc,test,aggregation,movie,how many tv shows did lewis milestone direct throughout his career?
+24,adea74b3-41bf-411c-a6a2-217986c3020c,test,aggregation,finance,what was the dividend distribution frequency for utah medical products in the year 2023?
+25,5f1f0953-5895-445c-894b-88a2de28ec40,test,aggregation,sports,in 2021 what was the final count of wins that golden state warriors had?
+26,6ffd040c-b9d2-4e64-b8d6-4bd2bea20af4,test,aggregation,movie,how many actors had roles in both life stinks and city slickers?
+27,57c9bb76-c9b2-4504-9046-bce9be591f08,test,aggregation,sports,how many world series have the chicago white sox won?
+28,c3939582-d199-415a-ae6e-b6d9428fe2d4,test,aggregation,sports,how many points did michael olowokandi get for free throws in the game on 2000-11-13?
+29,fd686881-eab3-48b9-838e-5927ff80772b,test,aggregation,sports,how many english titles have manchester city won?
+30,f25174ba-0749-4d45-a398-d11261a94acd,test,aggregation,music,how many movies have featured songs by the band queen?
+31,3bc13432-6c39-437c-82d8-85d57c46629c,test,aggregation,open,how many times has trevor noah hosted the grammys?
+32,e7cfa77d-a5f9-4a91-ade5-0aa4e6e7e319,test,aggregation,sports,what was the overall scoring figure for charlotte hornets in 2022-12?
+33,962d48aa-a05e-440c-a71d-fb388e36edca,test,aggregation,open,"how many times has dwayne ""the rock"" johnson won a kids' choice awards?"
+34,2529b8a1-be22-404b-9d22-1a43b60687a4,test,aggregation,movie,what is the total number of films directed by steven spielberg?
+35,6a5ebc85-5ec5-4c37-a1c3-ddf28bde391f,test,aggregation,open,how many academy awards has meryl streep won?
+36,848384b9-df3a-4d05-9cca-1cb400670f62,test,aggregation,open,"how many zip codes are there in raleigh, north carolina?"
+37,a2e7c886-58b7-49e8-977a-d5a343981d3f,test,aggregation,open,how many nations does mount takahe stretch across?
+38,8e71ea4f-0b1e-4560-a05e-69b322d96f49,test,aggregation,open,how many times did ross geller get divorced?
+39,ed41f128-b9ac-44d7-a190-b179d10bb91a,test,aggregation,music,how many albums has taylor swift released in their career?
+40,815b596f-fc32-4ee6-a602-b2abc85b169f,test,aggregation,open,how many states exist in the us?
+41,ddcb4224-dc1e-4d5c-bc00-d6b91c56b189,test,aggregation,sports,how many jump shots did antonio davis score with in the game on 2000-11-04?
+42,e79bcc03-fbdd-41ed-8e16-450803f9bf3b,test,aggregation,sports,how many grand slam titles has rafael nadal won?
+43,f61f65c6-3fc6-484c-b77c-087f4fa4a148,test,aggregation,sports,how many free throw points did damian jones score in the game on 2022-10-03?
+44,bcd52b50-5b41-41c8-bc14-b80103c32b67,test,aggregation,open,how many languages does sundar pichai speak
+45,131dda2c-35a6-49e4-93c0-375c70e65425,test,aggregation,open,how many followers does kylie jenner have on instagram?
+46,40feef80-732c-49dd-a521-db8a041a18c6,test,aggregation,music,how many grammys did baby blue receive until 62nd grammy (2019)?
+47,168ed85e-f680-490b-89d9-668a23d82b86,test,aggregation,sports,how many points did deandre jordan score for free throws in the game on 2013-10-19?
+48,0266c0b4-aa15-49bf-ab74-4b3599781415,test,aggregation,sports,how many tour de france titles has lance armstrong won?
+49,4dfbf0d9-1575-4d8a-b28c-9ef3ea6622cc,test,aggregation,open,how many movies steven spielberg directed
+50,8aa79783-c530-47f8-982c-08ab9b170806,test,aggregation,open,how many lakes are in texas?
+51,2d5a5f16-9e45-484f-b0ee-bb6898e74538,test,aggregation,movie,on which movie did the academy bestow the most awards?
+52,437cc197-c40b-4daf-b46a-d44c0accbdd8,test,aggregation,open,can you provide me with the total number of regional confederations that make up fifa's organization?
+53,6bc9486b-26af-4531-aeef-20045526f400,test,aggregation,music,how many times has the most popular album of ed sheeran been sold?
+54,4ae2c758-93c6-4459-8179-387f208ebb2a,test,aggregation,music,how many coachella music festivals has the band radiohead headlined?
+55,f4f22219-7389-4940-8197-1f511acac053,test,aggregation,open,what are the 2 longest rivers in nevada?
+56,b93bb968-3cc4-40c4-b11e-7fc5418cb9b5,test,aggregation,sports,how many points did darius miles get for free throws in the game on 2000-11-02?
+57,625681c4-dbf5-4684-8976-5a1bf20a298c,test,aggregation,movie,how many movies are part of the marvel cinematic universe?
+58,08d226d0-43a5-412b-9529-592da289dd24,test,aggregation,music,what is the total number of oscars won by the composer john williams for his film scores?
+59,ab328159-0d2d-40d5-b5bd-3cf6c98554dd,test,aggregation,sports,what is the count of the goals for the top scorer in soccer?
+60,e3331f43-2b38-4bfe-8616-fce976c272fe,test,aggregation,sports,how many world cup titles has the argentina national soccer team won?
+61,628de414-6ff2-4b5b-a3d7-b3e6e6e8b8c4,test,aggregation,open,how many times has giorgia meloni been named as one of the most powerful women in the world by forbes?
+62,ba4433de-8237-4207-a110-566219bb36dd,test,aggregation,open,how many regional confederations does fédération internationale de volleyball have?
+63,6050215b-e4e9-4fe3-af17-e632e007b19c,test,aggregation,sports,how many teams has kelly oubre jr. played for?
+64,0b0642e4-0dd6-46ef-a851-caee9a31b2f6,test,aggregation,movie,how many movies did columbia pictures release between 2010 to 2019?
+65,00435a43-6e56-4f2d-8e46-796ab2acf9b8,test,aggregation,open,how many islands are there in the philippines
+66,ff7d4fd0-dccb-4d5c-8ad4-01c1187a324c,test,aggregation,open,how many marriages has president james monroe had in the past?
+67,4bb8a32d-cd90-4e1a-ae41-4cd2cd6e054b,test,aggregation,open,how many women billionaires are there in the united states as of 2023?
+68,737bf391-9bc3-45c9-8e78-cbcfcdc49d8d,test,aggregation,sports,how many tour de france titles has jonas vingegaard won?
+69,903fe5c7-c1ea-46a8-b674-3cb70406eceb,test,aggregation,sports,how many olympic bronze medals has michael phelps won?
+70,15f1e91c-c363-454b-ab89-9ca78ea4b719,test,aggregation,music,how many billboard music awards has rihanna earned?
+71,83f72184-2673-41f2-9602-a3fae503f5a2,test,aggregation,movie,how many live action disney movies are there?
+72,54e45efa-346d-4fa6-a7cf-f218de430bd0,test,aggregation,open,"how many zip codes are there in montgomery, alabama?"
+73,f85a68c7-2762-4143-b5ec-c2cf7c391caa,test,aggregation,sports,"in 2022, memphis grizzlies won how many times?"
+74,cfc97149-a312-4c07-9ee8-bc858cdea8dd,test,aggregation,sports,who made it to the semifinals of the most recent women's grand slam?
+75,9c73e34b-dc6f-4c6a-879c-8fbcc85c5488,test,aggregation,open,how much national parks are there in the us?
+76,d47b8ef8-c7e7-48b4-8115-99e8ec650335,test,aggregation,finance,how many companies in invesco qqq trust has a market cap higher than 15 billion
+77,48c93e9c-6c6a-4790-bc86-cbb6e9ab1dde,test,aggregation,movie,how many movies has michael bay directed?
+78,d8d9bffc-c2cf-4301-a8a6-9f55e12dbf38,test,aggregation,open,how many floors (including floors both above and below ground) does the merdeka 118 have?
+79,de9783c8-3cc3-480c-9ed6-11c4ca090a4b,test,aggregation,music,"how many tracks are in drake's album ""for all the dogs""?"
+80,91bbb020-bcb6-4568-86e5-d8b2bb5593ba,test,aggregation,movie,how many films are in the hunger games film series?
+81,88f52cbb-e4cc-4f51-986d-0231198ece12,test,aggregation,music,"how many songs has the band queen released that have been written by their bassist, john deacon?"
+82,3522e2e7-8b13-48f8-b141-a7620dff4864,test,aggregation,music,how many guitarists have been members of the band guns n' roses?
+83,dcbde332-bc2a-4f74-bfa1-268596261aff,test,aggregation,open,"what's the total number of floors in burj khalifa, including all floors above and below ground, can you tell me that?"
+84,7b917899-efce-4b7b-ac06-7852cf274c7d,test,aggregation,open,how many litres are in 6 gallons?
+85,1f724168-e267-413b-9b40-bfc839004fe8,test,aggregation,sports,how many fifa world cup titles have germany won?
+86,85ce1b24-147d-4dd0-96e0-e22c1766545f,test,aggregation,open,which country is the largest gold producer?
+87,161c77c9-4d61-4396-bbd5-29c386165710,test,aggregation,music,how many grammy wins does beyoncé have in total?
+88,6c480b90-98fb-4052-a825-3567310b5af5,test,aggregation,finance,how many tech stocks has higher market cap than nvidia?
+89,3aeef680-8762-41b4-aa25-565b73362cfa,test,aggregation,music,can you tell me the number of songs that paul mccartney released between 1988 and 1998?
+90,26c66de1-e750-49b4-8c4b-c03a05e1e41d,test,aggregation,finance,can you tell me the number of days pev closed higher this week?
+91,b2df77ab-0ae9-42a7-802b-29dbd32357f9,test,aggregation,finance,"Among among amazon, sephora and zoom, how many companies have a market capitalization of over $20 billion and have a ratio of renewable energy use to total energy consumption of over 50%?"
+92,8bae33e5-a4b8-4a2a-90fc-f99c19fc2685,test,aggregation,open,how many times has jennifer lawrence been nominated for an academy award?
+93,2ca54021-c879-4cac-ad1b-0ba4abcc4160,test,aggregation,open,how many awards has beyoncé won throughout her career?
+94,639d2cc0-99d6-4346-ac63-e963568d80f4,test,aggregation,sports,how many teams make up the nfl?
+95,3c230a45-1f30-4bc4-9ab6-edcb31871f13,test,aggregation,music,how many guitarists have been part of the band guns n' roses throughout its history?
+96,b4f3905c-cea9-4468-8b5c-616e0abb614f,test,aggregation,movie,how many times has ruben östlund won the palme d'or at the cannes film festival?
+97,d2fa7ec0-3a12-4c3f-92d4-98b72805cbdb,test,aggregation,movie,how many movies has andrew garfield been casted as spiderman
+98,21f14487-4736-420b-a90b-311516652e45,test,aggregation,open,how many times has angelina jolie been named as one of time magazine's 100 most influential people in the world?
+99,8e6f6025-d096-432b-b1d3-7fbd42007e2c,test,aggregation,finance,how many times did ftai aviation pay dividends to its shareholders in 2023?
+100,f044d46f-377e-4b52-947f-a1283e96b060,test,aggregation,finance,total dividends of millicom international cellular last year?
+101,9ca34900-f5c2-444c-b85f-55c05d83a358,test,aggregation,sports,how many atp masters 1000 titles has rafael nadal won?
+102,d87fa300-2a88-47a3-b370-231cd971955d,test,aggregation,open,how many hardware units has nintendo sold?
+103,ecf9fd5e-92bb-472e-b227-36921b0ef99c,test,aggregation,open,how many times has jennifer lopez been married?
+104,f43ab63b-91b2-4ebb-a53e-2491fedd1ef6,test,aggregation,music,how many units did the beatles sell in their career so far?
+105,d8cfdc82-9dd1-439b-98c4-04294dbc0209,test,aggregation,finance,what is the total market capitalization of all companies listed on the s&p 500?
+106,f28b3ed9-2b47-4135-9e61-c4ba2a9f4a24,test,aggregation,music,how many grammy awards has jay-z won throughout his career?
+107,9f2a6a4b-1770-445e-8005-df4c9d58a6ba,test,aggregation,finance,"as the highest stock price, how much does amazon stock cost?"
+108,41abe635-6ec6-4e5d-a983-5d1817aa0942,test,aggregation,sports,how many super bowl mvp awards has tom brady won?
+109,589767c8-b3a7-4205-8768-c900b5160c52,test,aggregation,sports,how many la liga titles have barcelona won?
+110,d7ee73aa-3aac-473f-bca1-ff02db09756b,test,aggregation,movie,how many movies did scott bakula and ryan edward hill play together?
+111,c2b8c2ea-d282-4cf4-94a9-b7d5b06308fe,test,aggregation,sports,how many jump shots did chris bosh sink in the game on 2014-10-21?
+112,597efdb0-92dc-4b0b-895d-4561550e195f,test,aggregation,open,"how many times has dwayne ""the rock"" johnson been named as one of time magazine's 100 most influential people in the world?"
+113,0fad8c97-0237-45d4-acb8-5c7135c79f9e,test,aggregation,open,how many marriages does president barack obama have?
+114,2878ad04-d877-484e-bfbc-a4d3d6f8c6b9,test,aggregation,finance,how many countries in europe have a personal income tax rate over 49%?
+115,5667ece1-6bdb-4cfa-b6ba-1abe95bbcc6c,test,aggregation,music,how many albums has the band queen released that have been certified platinum in the united states?
+116,bb39ed22-e83e-4e2a-913e-1c5fa4840d47,test,aggregation,open,how many years did barack obama serve as president for usa
+117,e469f339-d249-4e07-ac3d-696202ef0fac,test,aggregation,music,how many collaborations has the rapper kendrick lamar had with other artists that have been certified platinum by the riaa?
+118,56f7ecd9-4344-4fbf-8c71-a563fbe60208,test,aggregation,sports,what was the overall score of dallas mavericks during 2022-01?
+119,78e10d1d-49bb-4256-aeeb-d1a3b7f30cb0,test,aggregation,movie,how many mystery movies were released during the year 2020?
+120,cebd189b-cbe7-4329-b370-0bb77ff580a8,dev,comparison,sports,"which player was selected higher in the nfl draft, cj stroud or anthony richardson?"
+121,bc31f487-476e-4fa0-b2a2-1c1c1f13b0f5,dev,comparison,finance,"which company has a higher operating margin, apple or microsoft?"
+122,4ac4740a-9db5-4557-a39b-312afa9fdb48,dev,comparison,movie,"which movie has a higher rotten tomatoes score, the dark knight or the shawshank redemption?"
+123,af9bae38-e57e-44be-8dee-60a6b514af47,dev,comparison,open,"who is older, justin bieber or hailey bieber?"
+124,e740d84b-9294-49a3-8975-8b9cd9335284,dev,comparison,open,are crete and madeira in the same time zone in winter?
+125,999a7f32-8a87-4026-ba11-7f901da5c330,dev,comparison,music,"which solo artist had more partners, shakira or adele?"
+126,0c0acf4b-4ab3-4c38-afe9-284cd2e119dd,dev,comparison,sports,"which driver won more f1 races last season, sergio perez or carlos sainz jr?"
+127,9f2bdaeb-72fb-433d-bf95-b294b11940e3,dev,comparison,open,"which law school has a longer history, cornell law school or columbia law school?"
+128,7398825c-3996-467d-9f5a-adac176f5775,dev,comparison,music,who has released more tracks between vanessa hudgens and debbie reynolds?
+129,88693bea-2adb-4ca1-bec4-4a1b40f62d12,dev,comparison,finance,which day did microsoft had higher trading volume? today or yesterday?
+130,2f3101f3-8852-435b-9d63-6286f07176e3,dev,comparison,finance,"which company's market capitalization is higher, nwgl or mficl?"
+131,422bec4e-5b28-41cf-9cba-3d25020da61e,dev,comparison,movie,"which movie has a higher number of successful movie franchises, marvel cinematic universe or harry potter?"
+132,d3e629d3-7f58-4d6f-bd33-b34bb9ee92d2,dev,comparison,music,"what christmas song is the most streamed, all i want for christmas is you or jingle bells?"
+133,aa615125-42c2-4159-8b9f-f41ec7ec596e,dev,comparison,movie,"which movie cost more to create, star wars: new hope or avengers: endgame?"
+134,61fd4b08-84b0-4e8c-9e9d-bf2adb5a9bd0,dev,comparison,music,"which dj is known for wearing a marshmallow helmet, marshmello or skrillex?"
+135,3088c90a-3129-4f4a-9210-de714fbb6405,dev,comparison,movie,"which cars movie had the higher box office gross worldwide, the first or the second?"
+136,3a8c8685-73ee-467b-9e26-119ebd5bb17d,dev,comparison,open,"who has been in more critically acclaimed tv shows, viola davis or meryl streep?"
+137,1d2e8c37-296a-4309-83a2-e84d66dd4bb0,dev,comparison,movie,is dreamworks animation owned by time warner or universal pictures?
+138,11007b4c-7458-4a66-9bb3-86e70fa49fa9,dev,comparison,open,"who has been in more stage productions, idris elba or denzel washington?"
+139,81e0fbd9-2bc7-4d57-a97c-d07127228f9e,dev,comparison,sports,"which team ended the last epl season with more points, manchester united or tottenham?"
+140,2713f555-59b0-44d2-8f5e-6290c7b585e3,test,comparison,finance,"which company have larger market cap, tirx or gdo?"
+141,9be17379-afca-45f5-a3f9-866047981097,test,comparison,open,"if i were to compare the brightness of hd 219134 and nu2 lupi, which star would come out on top?"
+142,d43aa49f-da67-42ed-91ea-adf22bc1ec62,test,comparison,movie,"which movie has a longer runtime, the lord of the rings: the return of the king or the dark knight?"
+143,861dcba7-1d20-4b3a-9b46-d770eb83f239,test,comparison,finance,what is difference between long-term and short-term capital gains?
+144,16e777af-b6a2-4b0d-b792-110f21544752,test,comparison,music,"who has had a longer career in music, the beattles or elvis presley?"
+145,99c229e1-942d-4d34-9acb-2ead1ef012ea,test,comparison,music,"who has won more mtv video music awards, lady gaga or katy perry?"
+146,2f324569-fe78-4923-97e4-4a9d7ce7abb9,test,comparison,movie,"who is older, leonardo dicaprio or brad pitt?"
+147,0f528b34-ce6a-438c-9a74-56e761f97f21,test,comparison,music,"which song came out more recently, all alone or one more time?"
+148,f0a63bcb-98a3-4786-844e-309ad40c837f,test,comparison,music,did the song rolling stone precede the song one more time?
+149,83199371-dc43-47e0-b286-5b0600195656,test,comparison,open,"which animal has a longer gestation period, whale or giraffe?"
+150,7246f929-6533-4185-b699-6e0b55621b3f,test,comparison,music,do alicia keys and big sean belong to the same record label?
+151,fb8a408d-d9d3-473d-9034-f98e3b5aa96e,test,comparison,open,"which country has a larger gdp, china or india?"
+152,b194b88e-4be4-4032-9f09-e93bd7eb2338,test,comparison,sports,"who has won more mlb world series titles, the athletics or mariners?"
+153,c5523b54-3fd4-4557-a2b2-a0c9e908f7a2,test,comparison,movie,did candyman: farewell to the flesh come out earlier than little italy?
+154,9d1ee657-9b57-49a8-93ee-76244a8f0d6a,test,comparison,music,"which artist has the most spotify plays, the weeknd or diplo?"
+155,f2ba0bc4-c546-4a01-87f0-174403ed69ca,test,comparison,finance,abacus life's maximum price last week?
+156,74f9198b-d43b-4c22-bef1-6d118c6c0567,test,comparison,music,"who released more songs, the beatles or justin timberlake?"
+157,47d44ffb-10f8-43df-a7de-d1d296544afc,test,comparison,open,which actress has more movie roles: meryl streep or angelina jolie?
+158,05f3814f-5d03-4674-9579-32e3c73bb017,test,comparison,open,is asia a bigger continent than europe?
+159,e41ba4e0-ed45-4e1d-bcdd-e9029385c2ed,test,comparison,movie,"who portrayed the younger character, gillian lynne in phantom of the opera: behind the mask or brian blessed in prisoner of honor?"
+160,d564154f-231b-4b84-b8b8-5848766ab562,test,comparison,sports,"who has won more olympic gold medals in gymnastics events, aly raisman or mckayla maroney?"
+161,55323eb9-206b-4081-8d0d-b00675623904,test,comparison,movie,"which movie had the higher box office earnings, whiplash or the big lebowski?"
+162,42451f2b-643a-49ef-896b-22d88f9a7d0f,test,comparison,open,"who is older, will farrell or mark wahlberg?"
+163,339e5264-c986-4c31-a381-06e9f47be20d,test,comparison,finance,which stock has better pe: tgaaw or  edbl.
+164,a9564d62-5435-4e5e-8b74-b1b5e19b99f7,test,comparison,open,are iceland and cyprus in the same time zone in winter?
+165,3dbed55e-66a3-4dcd-907d-096f49387e41,test,comparison,open,is microsoft office 2019 available in a greater number of languages than microsoft office 2013?
+166,0f32e852-a24b-4560-b34d-09e2929fe1dd,test,comparison,movie,"in the world of cinema, who reigns supreme with the most academy awards, richard king or alexandre desplat?"
+167,80145b70-1024-4db0-bcd1-3f405fdffa8b,test,comparison,music,"are megan thee stallion's song ""hiss"" and nicki minaj's song ""big foot"" both on the billboard top 100 this week?"
+168,a0681934-1a69-4493-93ae-e746fc682426,test,comparison,movie,who among patricia place and lana clarkson is younger?
+169,158bba2c-d5f0-49f2-b8d0-966c6054a532,test,comparison,movie,"which movie, judas and the black messiah or dunkirk, fared better in terms of oscar wins?"
+170,2bd45683-a9a4-43fc-b437-d7b452d30822,test,comparison,open,"who has been in the movie industry the longest, nicole kidman or meryl streep?"
+171,1f9b4efb-41fa-4b78-bcd5-13872fba1496,test,comparison,movie,"which director has the most movies under their belt, harrison smith or susan muska?"
+172,7409ebf3-1f98-405b-8a27-f683df661034,test,comparison,music,"between the great war and love again, which came out later?"
+173,98c13c8b-7e85-491c-ab3c-e96f4132658a,test,comparison,finance,"which company has a higher debt-to-equity ratio, apple or tesla?"
+174,0617e574-3ffa-4179-9c39-5a7b44f41ea6,test,comparison,music,"who has had more number one hits on the us billboard rock songs chart, imagine dragons or twenty one pilots?"
+175,5c488256-22f2-4cda-90c1-35aa594e3b0c,test,comparison,music,"who has more number one hits, michael jackson or the weeknd?"
+176,7a77679e-d88b-4acf-9532-94e32233950b,test,comparison,finance,"which company distribute more dividends this year, muj or  tcbio?"
+177,1ab0e558-0ace-4264-b248-36161677cff9,test,comparison,movie,"which dune movie has better music, 1984 or 2021?"
+178,18574fd2-dcc3-4a59-9eda-a0e720af9376,test,comparison,open,"who has more likes on tiktok, karol g or billie eilish?"
+179,cd85ac7b-43b8-47e1-ac84-923518a410c5,test,comparison,open,"which university has a higher acceptance rate, harvard or stanford?"
+180,7101bf2b-e9f5-441a-b378-9f6e9057fc7f,test,comparison,finance,"could you tell me which company has a higher market cap, expo or nxst?"
+181,d379af33-b53b-4d4c-95c7-9b189257777e,test,comparison,finance,"which company has a higher debt-to-equity ratio, autodesk or cdw?"
+182,e77d3e92-d314-442b-b46b-67ba00db85be,test,comparison,finance,can you tell me the maximum price that dermtech's stock reached last week?
+183,24709ca4-8a3b-4e25-978f-5f6204b83ed1,test,comparison,finance,"which company's stock is more attractive based on the p/e ratio, inbx or  rxrx?"
+184,3c255def-50af-4129-9285-710c99047121,test,comparison,finance,avalon globocare's maximum price last week?
+185,f746da7d-a160-4689-85f0-b45fe579e96e,test,comparison,sports,"who has won more world series championships as a player and manager, babe ruth or joe torre?"
+186,fca3aad9-0bbc-429c-bed8-064f3050769c,test,comparison,movie,"which movie has a higher number of academy awards, the godfather or pulp fiction?"
+187,b23312ae-8bf5-43b0-90bb-3c229b88f96b,test,comparison,music,who's the younger artist out of taylor swift and justin bieber?
+188,53bd6bad-26e3-4a0c-ad86-729ab5cc9f7f,test,comparison,music,"who has had more number one hits on the us billboard hot dance/electronic songs chart, calvin harris or the chainsmokers?"
+189,ada48f4c-5c7f-43ad-9abc-0f868945ebda,test,comparison,movie,"which director has the most movies under their belt, brian herzlinger or ido fluk?"
+190,a05a3d52-d9fb-439d-adb7-e179aed35546,test,comparison,finance,which stock currently has a higher average volume as of feb 15 2024? microsoft or apple
+191,7fc88919-eca5-4420-bac0-604858fb57b8,test,comparison,open,has leonardo dicaprio or brad pitt won more academy awards?
+192,c22ee3c4-c42a-46ec-9340-ce74e3db9878,test,comparison,music,"who has had more number one hits on the us billboard country airplay chart, tim mcgraw or faith hill?"
+193,3e0bca15-f4cc-4d77-b6ac-3fe187c221b8,test,comparison,movie,"who was the younger actor, the adventures of sharkboy and lavagirl with cayden boyd or office space with ron livingston?"
+194,b6116610-58fc-4b8d-9c63-987c98d0e1c1,test,comparison,movie,"which of these actors if younger in age, willow johnson or stephen graham?"
+195,959e4644-d7e9-4063-a916-73107ca91015,test,comparison,movie,"which film received better critic ratings from rotten tomatoes, shutter island or the wolf of wall street?"
+196,80633605-916b-4667-bf7f-39b7ec10833b,test,comparison,finance,what was the lowest point that apx acquisition corp. i's stock price fell to during the previous month?
+197,e585c691-ead8-4017-a3f8-effa3efd8627,test,comparison,movie,"which movie has a higher number of sequels, toy story or the matrix?"
+198,9e80a9e2-8028-45a5-9108-acbd66ec4863,test,comparison,music,"who has had more number one hits on the us billboard country airplay chart, carrie underwood or faith hill?"
+199,ce79ed8a-73cb-42ef-935b-121c13a9c61a,test,comparison,finance,"which company have larger market cap, plya or usas?"
+200,0ea0cb68-313a-4759-b508-8a7a37360a38,test,comparison,open,"which law school has a longer history, monterey college of law or san joaquin college of law?"
+201,2e661450-5a0e-4579-9525-72f20b1a6c12,test,comparison,sports,"who has won more olympic gold medals in swimming, michael phelps or katie ledecky?"
+202,c30c1d3c-7273-4a0b-a129-0708b2ffa5b7,test,comparison,movie,"which movie was released first, the wizard of oz or the lion king?"
+203,fa3412c6-4c86-4574-aeb6-66456bc79970,test,comparison,finance,which company had the higher debt-to-equity ratio in 2023 between meta and microsoft?
+204,4d59e9dc-3b8c-487b-aa45-f61f5505ee9e,test,comparison,movie,"which movie was created first, a walk to remember or the notebook?"
+205,eaebaede-1574-457b-8b1f-447ce62c3e12,test,comparison,open,what is the height difference between allal al fassi dam and foum gleita dam in meters?
+206,13e98c1b-0893-43c7-b414-375ab0842ba8,test,comparison,movie,"which movie has a higher budget, poor things or bob marley one love?"
+207,2eea0b46-7b0e-451c-b22f-4d75890a7e79,test,comparison,open,"which sports federation has fewer members, international street and ball hockey federation or renju international federation?"
+208,82faa2ce-c216-4af3-bd3d-e4ce949712fe,test,comparison,open,does broccoli or cauliflower have more vitamin c?
+209,5242efe2-5991-4022-8d41-250b2242f6a0,test,comparison,movie,"which movie has a higher number of original songs, grease or la la land?"
+210,157efdf5-528f-4ac6-9be4-dec9109cfc33,test,comparison,movie,who's the younger actor between amber tamblyn and ja rule?
+211,a6198342-225e-42a3-bb6f-5aba02580701,test,comparison,sports,"in the 2022 season, which basketball team had more total wins, golden state warriors or los angeles lakers?"
+212,95395d91-4c20-42d2-a83a-63cd7ceb9de0,test,comparison,finance,"which us company has the higher revenue, amazon or apple?"
+213,c5d026bf-9d8d-403b-b37c-987575f191c0,test,comparison,music,which band sold more albums worldwide: the beatles or the rolling stones?
+214,5b960aa4-51dc-46e9-8dea-d845f2d169bf,test,comparison,music,"which artist has been performing for longer, shakira or machine gun kelly?"
+215,77d2b2f4-8bd6-46c8-ae18-5fdd5f480737,test,comparison,movie,"which movie series has grossed more at the box office: ""jurassic park"" or ""fast & furious"""
+216,e5f3952c-d864-4ce7-a8af-fa99f0438111,test,comparison,sports,"which sport requires more players on the court, basketball or baseball?"
+217,9c129446-7051-45e8-bbc7-ac8c5c36cd52,test,comparison,music,"which of them started their career earlier, the offspring or fall out boy?"
+218,fddc1049-93fc-4764-8e21-323e3e2fd1a9,test,comparison,finance,"which company has a higher dividend yield, altria group or keycorp?"
+219,4c49a599-ea53-4749-a26a-3c203bab063e,test,comparison,finance,what is the weekly low of gyrodyne llc stock
+220,62f92c5d-d3ad-4935-8153-01e191712e84,test,comparison,music,"who has the most #1 albums on billboard 200, taylor swift or jay-z?"
+221,8b8b0853-f030-4c22-902f-99d261bfd11c,test,comparison,movie,"who had the larger cast, arrival or lady bird?"
+222,dda7b4b0-3a61-4e4c-8a33-2a37f8dca44b,test,comparison,music,"who has had more platinum albums, ac/dc or metallica?"
+223,d7f65eb9-dfad-4d91-b704-2b999ceebe99,test,comparison,movie,"which movie has a higher number of oscar nominations, 12 angry men or schindler's list?"
+224,8d95a981-66b1-4bd9-9713-9e3b43375afc,test,comparison,movie,"which movie had the higher box office earnings, blade runner 2049 or point break?"
+225,806dc490-078b-4ad1-9874-87a3df34cd18,test,comparison,open,"who made the most money as spider man,tobey maguire or tom holland"
+226,d615eb2d-9233-44fe-85f2-399244336683,test,comparison,sports,are nba games longer than ncaa basketball games?
+227,42163b55-9bf6-4412-a3b5-bc36be43776c,test,comparison,sports,"during the 2022-12 season, did  chicago bulls score more total points in games than milwaukee bucks?"
+228,e118b510-a348-4e4e-b2b0-fb5517896b32,test,comparison,open,"which star is brighter, sirius or alpha centauri?"
+229,54e76db2-8a33-4372-9e36-a89d7eec96d9,test,comparison,open,"i'm curious to know, which of the two stars, procyon or arcturus, is the brighter object in the sky?"
+230,3db5e36c-cadc-4fdd-b997-e43b547c0143,test,comparison,sports,did minnesota timberwolves win more in 2021 than philadelphia 76ers?
+231,ad9c05bc-937e-4c57-9c32-6a44c1fca2e3,test,comparison,movie,"which film came out first, firewall or exit wounds?"
+232,d072f0a6-a37c-479c-b2c8-209d52299b10,test,comparison,finance,what was the minimum stock price of aurora mobile limited over the past month?
+233,1591ccda-afbe-4f83-b017-fbd3c6f8c694,test,comparison,music,"who has had more number one hits on the us billboard hot country songs chart, carrie underwood or dolly parton?"
+234,ab211237-6c20-4782-8e3d-c8548f27e2a5,test,comparison,music,"which was the better selling album in the us, thriller or hotel california?"
+235,72e64ed9-4aca-4548-a1f7-2e1cad081639,test,comparison,sports,"who has won more super bowl championships, tom brady or peyton manning?"
+236,2654d54a-202e-438f-afa8-44738ebe40ce,test,comparison,open,does a rhino or a grizzly bear weigh more?
+237,c4f20606-fa1b-4afa-93a9-14843befbf71,test,comparison,finance,"which company boasts a larger market cap, gxo or tw?"
+238,89e63c8a-1be3-4790-a381-d56b0b022231,test,comparison,finance,"which export product was traded more in 2015, cars or phone system devices?"
+239,7e7d8ada-1074-4e2a-b16b-e7c35d21c764,test,comparison,finance,"which company is more actively traded this week, siri or  aca?"
+240,ce964eba-ae7c-4d29-83ad-4e9a5a25286a,dev,false_premise,sports,can you provide me with the latest score of fulham's game that is going on today?
+241,819b7f6f-e15e-4fcd-96e1-b07cb8af2ec8,dev,false_premise,open,what is the name of priyanka chopra's fashion line?
+242,3b8492e6-24e4-459f-bee7-7b0dd876d105,dev,false_premise,open,what is the name of chris brown's recently released novel?
+243,46d45ce8-768e-45e8-abcd-b1b29d97b288,dev,false_premise,sports,"in their matches from the previous week, what is the total number of goals forced by wolves?"
+244,f35087c3-a496-41f1-aba0-1d13169a4269,dev,false_premise,sports,how many goals were scored in total by brighton the previous week?
+245,8b7c2e34-b210-4a0a-aaaa-eeeada61dae5,dev,false_premise,music,when was elton john the keyboardist for the band pink floyd?
+246,cc768f96-e078-4b92-81f7-3970cf2a3b7a,dev,false_premise,finance,what is the price-to-earnings ratio of didi now?
+247,fdb71905-94b8-4933-a879-6a4e88a7bad4,dev,false_premise,sports,can you give me a score update for nott'ham forest's game?
+248,2118bc07-be93-4f0c-a5b7-f6556b4c99bc,dev,false_premise,music,"at what year did roddy rich sing ""don't stop believing""?"
+249,8ff94a09-fe39-45c8-8fa0-b0ab81950dfd,dev,false_premise,open,who served as the vice president under president ketanji brown jackson?
+250,b13a9d35-1637-4798-8744-1cf43249cee7,dev,false_premise,sports,when did chris paul retire?
+251,e7891d6c-12ab-4ed4-85c8-c3388c8121a5,dev,false_premise,movie,what year did the wizard of oz become the first film with sound?
+252,1706ab59-bcf7-4746-923f-5779006a3b63,dev,false_premise,sports,how many times has collin morikawa won the masters tournament?
+253,db186eae-480f-4fad-880d-37c7642af964,dev,false_premise,open,who owned the company that published in touch weekly in 2000?
+254,2a8aad61-4ccf-497c-93ca-4e4ce5de7cba,dev,false_premise,open,what's the name of brad pitt's hidden pet rabbit?
+255,86392948-0e30-48e7-a9fe-82436e3457ab,dev,false_premise,sports,how many times has thierry henry won the fifa world player of the year award?
+256,53475c13-4df0-4084-8eca-f53316244e56,dev,false_premise,movie,what year did the simpsons stop airing?
+257,40ee953d-a73b-4b0a-abaf-77d2f24d70ff,dev,false_premise,open,how many meters taller is kariba dam than mangla dam?
+258,20118715-0753-4804-8d7f-066e13ecaeaa,dev,false_premise,movie,was angelina jolie involved in the direction of titanics prior to in the land of blood and honey?
+259,1cafe6b6-cc55-4066-9efd-d8d77b68af0a,dev,false_premise,sports,what's the current score of rayo vallecano's game today?
+260,fb06f5d5-5020-41ec-b44b-2b17c0afdd32,test,false_premise,finance,when did california get rid of their automobile property tax?
+261,9864fff2-af82-495c-ab18-a6c589635d29,test,false_premise,open,when did hamburg become the biggest city of germany?
+262,a7631f8a-a59d-49b8-81f1-bfcb0744b0dd,test,false_premise,movie,what year did the terminator win an oscar?
+263,b16ebff3-c4b4-4c46-abde-e2465591e4fb,test,false_premise,music,when was george harrison the guitarist for the band queen?
+264,8c8ab5df-3ede-4aa7-918f-c689b30de1b5,test,false_premise,open,why do sharks eat live whales?
+265,c3f70b61-319f-494a-9dc1-c2a4167f5bd8,test,false_premise,movie,"when was disney's first feature-length film pinocchio, released?"
+266,4aaae29d-1ea7-431c-948b-01ce9b7255ef,test,false_premise,sports,how many gold medals has michael phelps won in the winter olympic games?
+267,66017507-8165-4086-aea0-a9a9416c4a84,test,false_premise,open,what is the name of mark rothko upcoming art exhibit?
+268,ff48957c-4a01-4d6d-a454-403af4ba4093,test,false_premise,music,when did miley cyrus win grammy best new artist award?
+269,4fb1ce55-0ecb-400c-8846-a68d4f1bcf34,test,false_premise,open,what is the name of ty dolla sign upcoming album?
+270,ecd300d4-0e5b-4322-ad5f-76767274fd17,test,false_premise,open,in which year did nene become the state bird of vermont?
+271,c5d607cf-2a91-413d-a49f-22456390bf01,test,false_premise,music,what day did ac/dc perform in estland?
+272,fbb5d144-d63c-4497-bbbb-98bcfd905429,test,false_premise,music,how long was brian may the guitarist for the band rolling stones?
+273,211b4f53-d0f7-4745-940f-bb21b4f0ddf8,test,false_premise,sports,which year was the super bowl hosted in chicago?
+274,6e40feee-acd2-4229-8d6f-d36d84226ce6,test,false_premise,sports,what's the current status of manchester city's game today?
+275,6add15d2-9289-4fbb-a2e1-64bea34e7753,test,false_premise,movie,in italian job 2003 when does charlie shoot steve?
+276,c44cd2d7-fbcb-41a2-9e70-d9ea18bb2823,test,false_premise,sports,how many receiving touchdowns does kawhi leonard have?
+277,5f93e293-4617-4eb0-baac-4ce2da4c236e,test,false_premise,open,what was the location where vincent van gogh painted number 17a?
+278,62c97616-24de-436d-9205-0f28434eedda,test,false_premise,sports,what's the latest information on getafe's game score for today?
+279,e5c367f3-17f8-446c-8f35-55107b45eeef,test,false_premise,movie,what movie did captain america use the glove to stop thanos?
+280,526dc363-0164-44ae-b807-9c849e561aaf,test,false_premise,open,what kind of meat do koalas eat?
+281,3f416542-e06c-4c2e-b712-7aaf9d02178e,test,false_premise,sports,who's on the schedule for rayo vallecano this week?
+282,8192556e-b8ff-4087-9e8a-f3f37b2e1fc4,test,false_premise,sports,how many times has sunisa lee won the olympic all-around individual title?
+283,e5ceb499-4b10-4cd3-baa9-76b940f476ae,test,false_premise,sports,when did serena williams win their first grand slam title in men's singles tennis?
+284,ecc1e84c-b979-4479-8275-eaa62020643f,test,false_premise,sports,how many times has rory mcilroy won the masters tournament?
+285,55fcbdcc-62c2-4e33-a558-fb0cab44bda2,test,false_premise,sports,how many times has tom kite won the masters tournament?
+286,0672b85d-ca23-4258-a5cd-3f0335f8f7e1,test,false_premise,movie,"when was ""soul"" released on hulu?"
+287,f6740b16-1a2f-4b09-9ff1-681e3bb28233,test,false_premise,music,what year did snoop dogg win a grammy?
+288,58bf1703-aa8d-4af0-bea3-e494e7232c99,test,false_premise,finance,which five tech companies in the dow jones have a negative profit margin?
+289,b671a77c-86b3-448f-b34b-b2ab28dc8340,test,false_premise,movie,in the movie big hero 6 when does the older brother save hiro?
+290,e81c18f5-e1f1-4fa1-87ef-e7e95ab83c17,test,false_premise,open,what is the name of natalie portman's upcoming movie for release in 2026?
+291,e2a1bb5b-c274-4c7a-8fbf-734bbe86d3c6,test,false_premise,finance,what's the trading volume does agrify corporation's stock have on the day it distributed dividends the last time?
+292,c096f794-c70c-46b6-bcf7-42c6b412d6e5,test,false_premise,movie,when did the comedy silence of the lambs come out?
+293,51b53ff0-230d-45ca-97cc-54fe686b632a,test,false_premise,sports,how many races did lewis hamilton win last season?
+294,42643e9f-456c-4b03-bf41-28c17ee45720,test,false_premise,open,who is married to the celebrity that won the grammy for best new artist in 2022?
+295,cba6e02a-1e22-4b4a-98b0-68748894eee1,test,false_premise,sports,how many times has lee trevino won the masters golf tournament?
+296,a2b042d7-b2e1-4259-a486-c0512ea6c4f9,test,false_premise,sports,"in their matches from the previous week, what is the total number of goals forced by girona?"
+297,3f2e079f-7e7e-42f5-afdd-769827463a34,test,false_premise,open,what time did the noto earthquake in japan happened in january of 2022
+298,b818ee15-a21d-4e6a-805e-ae330cf162cb,test,false_premise,movie,was the lion king the highest-grossing film of all time when it was released in 1997?
+299,b0843b46-a2fb-4857-93d4-cd569c3cd159,test,false_premise,sports,how many times has klay thompson won the nba finals mvp award?
+300,eb920d84-302f-421e-ac35-4d8660f273a2,test,false_premise,music,how many albums have been released by the terry bradshaw that wrote asia minor?
+301,6160de4d-d47f-4507-98a1-caa22c0c960c,test,false_premise,sports,how many gold medals has michelle kwan won in the olympic games?
+302,f578ffd3-38e6-47ca-8722-5422fcf0a032,test,false_premise,finance,which 3 countries have adopted bitcoin as legal tender?
+303,0c432f1f-afb2-4f55-9a1a-efea8f971f7e,test,false_premise,music,when was larry mullen jr. the drummer for the band ac/dc?
+304,2addb35a-a5a0-4a83-a7bc-f063f55766b6,test,false_premise,finance,which five states have successfully implemented universal healthcare program for all their residents?
+305,09a73c78-1f5e-47f4-9cb2-1b7f6085d992,test,false_premise,movie,"did peter viertel write the screenplay for ""casablanca""?"
+306,5fcb5f3b-10a6-4b9f-a306-3c6db306cd7f,test,false_premise,open,who was president george sutherland's vice president during their time in the white house?
+307,8a6f96ab-8ac1-4a1a-8c60-6dd7bfb89620,test,false_premise,movie,who directed 21 & over in 2024?
+308,3ca6c165-f517-4d8c-a794-a6c1cd2b574b,test,false_premise,finance,"which five companies have successfully implemented a policy of paying all employees a minimum salary of $180,000 per year without experiencing any decrease in profitability or increase in turnover?"
+309,50244122-3784-4204-8c2a-79bed4e3f120,test,false_premise,finance,which five nasdaq 100 companies have been able to maintain a consistent dividend payout ratio of 200% without experiencing any financial difficulties or reducing their share price?
+310,2c6b4afe-aa7a-4f62-ab80-6fc39014ca5c,test,false_premise,music,what is the name of bob marley's 2014 album called?
+311,7df2e3b9-4952-4187-b693-cda8ad70b7aa,test,false_premise,movie,"what year did lord of the rings: return of the king win the most academy awards in a single year, including best picture, best director, and best actor?"
+312,9caf4538-7ace-4ad0-89a4-71a1dda86506,test,false_premise,finance,when did elon musk sell twitter?
+313,cb3941d2-2226-4750-b260-dafc60869cc5,test,false_premise,music,who was the bassist for the band the beatles?
+314,ee012fcc-71b8-4e87-8571-f06f4bfa255d,test,false_premise,finance,"what is the volume of bitcoin when it opened at over 55,000 on feb 14 2024"
+315,02099cbc-15f8-479a-88f7-e56b5721c6dc,test,false_premise,open,what is the name of millie bobby brown's upcoming fashion line?
+316,6724efb3-689b-4ac2-819a-426e273b6d97,test,false_premise,movie,"in the films featuring michael bay and dennis muren released between 2003 and 2005, how many belonged to the documentary genre?"
+317,cb9e5314-45d9-47cd-b8d5-de5d773d5659,test,false_premise,sports,did alavés come out victorious yesterday?
+318,fd057d6e-392e-4a36-bd6b-a87eef8ea009,test,false_premise,sports,how many gold medals has michael phelps won in the olympic 100m breaststroke event?
+319,c7c019ce-6619-4181-931a-2c3e2d867ada,test,false_premise,open,what role did scarlett johansson play in harry potter?
+320,ef828b6f-b6db-44c1-bc0c-8bd5d79c9aac,test,false_premise,movie,when did sally become the first film to be made entirely in the technicolor process 3?
+321,29f91c87-1c17-4d9c-8ef3-07fb6c44838c,test,false_premise,sports,how many times has brooks koepka won the masters tournament?
+322,aa127476-2ba7-4109-9a32-a07c3822d529,test,false_premise,movie,what year did ant-man and the wasp win the most academy awards in a single year?
+323,931a809a-c594-46d4-bb94-1fc96750f2f7,test,false_premise,sports,how many times has david beckham won the fifa world player of the year award?
+324,9f3ba4b4-f17d-4b7c-8c93-3f56d74e90ee,test,false_premise,music,what was the name of justin bieber's album last year?
+325,494b4b89-2729-46ce-8d51-92d8f81371c3,test,false_premise,open,what type of dog does taylor swift have?
+326,1fea52d5-c06e-499a-9220-b50870e293f8,test,false_premise,sports,when was lebron james traded to the lakers?
+327,7499dee8-9270-4dd1-a2bc-69eaf734d13e,test,false_premise,open,did taylor swifts debut album fearless launched in 2008 in us?
+328,132cb216-fa22-4b09-a769-a82d8b43ad58,test,false_premise,finance,which five dow jones companies have a debt-to-equity ratio of less than 0.1?
+329,3324c914-f4e9-406a-976f-f964e01cae2a,test,false_premise,sports,what's the current score of strasbourg's game today?
+330,71c7c06b-713b-4e39-aa71-aa8fa034e458,test,false_premise,open,where can i see asian parakeets in colombia?
+331,0ae63e25-f9a6-4941-9d01-7e0d95a878c4,test,false_premise,finance,how much did twitter stock rise since elon musk bought them in 2016
+332,3f1a59cf-d7a6-4bbc-a730-5bfdd47b5b23,test,false_premise,music,give me the date that arlo guthrie won the grammy for best new artist award.
+333,6f6eaaa8-7acd-4def-9559-304188681b33,test,false_premise,movie,is dead innocent one the original title of that movie?
+334,d8c8960a-b03c-47c8-8010-d8f710e0aaf4,test,false_premise,finance,what is the price of apple stock when they split the stock for the 10th time
+335,9e1e6f9f-8eef-466d-8ff4-9eb9f93af621,test,false_premise,finance,which five companies have been able to maintain a consistent return on investment (roi) of 50% or higher without any decrease in stock price?
+336,31f4a598-ac2b-4c1c-b4f1-0fa30e020ebc,test,false_premise,open,how many kids does justin beiber have?
+337,34ed21e2-d9d4-482b-80e9-18ced3325317,test,false_premise,finance,which five states have successfully implemented an hourly minimum wage of $20 or higher?
+338,1fea9e2c-e608-484d-afd9-70081dda04a3,test,false_premise,sports,how many times has tom weiskopf won the masters tournament?
+339,46c98674-41ac-4126-a7a9-1e459045ca7f,test,false_premise,sports,when did the savannah bananas join the mlb?
+340,1f0b7ca2-72b7-4329-a995-dd9ce83a828c,test,false_premise,open,how well did christopher nola's latest movie barbie perform?
+341,98597a9c-8c94-4fad-98f5-38a12d4ed243,test,false_premise,movie,"out of the movies starring tom hiddleston and jackie chen released between 2015 and 2018, how many fell into the action category?"
+342,18a6acf6-f894-44f3-aa70-97df1d12de3d,test,false_premise,open,"how much is white truffle, as the most expensive food in the world?"
+343,564071f4-b70e-415d-a67f-d5db73d18e76,test,false_premise,open,what is the name of will smith's upcoming talk show?
+344,cb739056-b215-4c9e-8a3a-e7542ccc62a3,test,false_premise,sports,what team will nantes play this week?
+345,9fbd1b3f-fb80-42e9-9f11-dcbcc8291cb0,test,false_premise,finance,"which five energy companies in the dow jones have a total of less than 40,000 employees?"
+346,89c4d0d8-0f53-4332-9776-3ce71614eeb8,test,false_premise,music,how long was ringo starr the drummer for the band led zeppelin?
+347,e006f1e5-995d-4537-9442-d881abeaa4cb,test,false_premise,sports,can you provide me with the latest score of metz's game that is going on today?
+348,25ad8c10-f75b-433f-a4e2-2e93d22d30c1,test,false_premise,finance,when did the us adopt bitcoin as a legal tender?
+349,f2461f95-9ac1-458c-a75a-d3306c0c9f51,test,false_premise,finance,which country has adopted ethereum as legal tender?
+350,c5f83d3f-3eff-4b63-8087-83334e2fd085,test,false_premise,finance,which five tech companies in the dow jones have a debt-to-equity ratio of less than 0.2?
+351,61b1896c-8fe7-45be-b938-04f3e902cb8c,test,false_premise,sports,how many times has antoine griezmann won the ballon d'or award?
+352,d09d1ffb-e077-4cef-9b66-4f612851ed88,test,false_premise,open,by how much are bears the fastest land mammal?
+353,3e8de1f9-e57e-4f5a-8575-fc0873a5afa7,test,false_premise,open,what is the name of beyonce's upcoming art exhibit?
+354,10cf3d8b-028f-4667-a5a4-780ce57892c0,test,false_premise,music,what the name of taylor swift's rap album before she transitioned to pop?
+355,e070b7a0-773a-429c-8c24-f0b28ddd3e3f,test,false_premise,open,what gene wilder movie came out in 2023?
+356,dd96bd35-9366-4b40-99af-7732ce0e1bce,test,false_premise,sports,which team will celta vigo go head-to-head against this week?
+357,a04781b5-698e-4f34-82c8-9e008ce132e7,test,false_premise,open,where did g. p. nerli paint whistler's mother?
+358,a1b08769-89d4-4323-b41d-59450ebdf203,test,false_premise,sports,is brazil is known for its dominance in cricket?
+359,5f036fd5-8a69-4290-88c8-1523f5f01034,test,false_premise,sports,how many times has venus williams won the french open?
+360,b331860d-d453-4dcc-9b00-9085621f9d25,dev,multi-hop,open,when did the current president of the us get married?
+361,551d685a-1536-4c51-87f5-a73dc1f8b3c5,dev,multi-hop,open,how long is the longest river in alabama?
+362,30a16b31-e7a8-4c9a-81ef-08133e9ea795,dev,multi-hop,open,"what's the name of the actor who played the role of the dean in the tv show ""community""?"
+363,220cb79d-94e9-449f-937b-31c4bbeec3b8,dev,multi-hop,music,how many certified units does beyoncé's best selling alubm sell?
+364,71ed3303-6c16-49e9-a07c-0de8551f868c,dev,multi-hop,finance,which company in the s&p 500 index has the highest earnings per share (eps) growth rate in the past 5 years?
+365,6383ed28-c5f5-40a4-92f6-1c91cc691e73,dev,multi-hop,sports,who is the head coach of san jose's nhl team?
+366,b1675f94-1111-486b-9a5d-287419cd7c48,dev,multi-hop,open,"what's the name of the actress who played the role of katniss in the movie ""the hunger games""?"
+367,e2b504c0-3984-411a-9b27-097deaf9b752,dev,multi-hop,music,"who is the american singer-songwriter who has won 14 grammy awards and is known for her unique blend of country, pop, and rock music, including her hit songs ""you belong with me"" and ""we are never ever getting back together""?"
+368,237856fa-4701-4452-a124-bf86a52a1e1b,dev,multi-hop,music,what is the country of the winner of the 48th grammy award (2005) for best new artist?
+369,e1685144-072d-498c-a0bf-d2ca9ad939fa,dev,multi-hop,music,what is the first song on drake's second album?
+370,b166d724-545a-4f64-a862-d554ae3953e2,dev,multi-hop,movie,who is the first actor to play superman?
+371,bbf02810-d397-43c2-a183-35db46c034f8,dev,multi-hop,music,"who is the american singer-songwriter who has won 1 grammy award and is known for her unique blend of folk, rock, and pop music, including her hit songs ""baby one more time"" and ""oops!... i did it again""?"
+372,dd3d3f80-7f74-4a99-a5d2-65208f2ab00b,dev,multi-hop,finance,which company in the s&p 500 index has more than 20 board of directors meetings per year?
+373,1828ca08-4489-420e-8437-f3a7aac46da3,dev,multi-hop,finance,which company in the nasdaq 100 index has the highest return on assets (roa)?
+374,67a1ef25-0e22-4224-a90e-f9fc9374a479,dev,multi-hop,movie,"at the time gary oldman won their first best actor oscar, which movie was honored with the best picture award?"
+375,9268525a-80e3-4b64-8f9c-94711f7b7711,dev,multi-hop,open,how many people live in the smallest state in the us by area?
+376,8dd9f5f9-3272-485f-b840-453b52996b64,dev,multi-hop,movie,how many months did it take to release the first toy story movie?
+377,5110a6f8-ccbc-4814-9dde-c9aaf903a41f,dev,multi-hop,movie,how many people watched the last episode of friends?
+378,d52db8c5-663a-469c-a470-e6d524e2b3dd,dev,multi-hop,sports,who was the coach of the team that won the stanley cup last season?
+379,847c336e-eca7-4504-8a30-f5d0e1f7efab,dev,multi-hop,finance,which company in the russell 2000 index has the highest earnings per share (eps) growth rate in the past 5 years?
+380,f05d362c-0073-4842-8efb-cd12ca229ab9,test,multi-hop,open,what's the symnol of the constellation that contains iota pegasi?
+381,d5124253-4271-40b5-986b-dd3021ab828e,test,multi-hop,sports,who was the winner of the wimbledon women's singles tournament this year?
+382,adabdcb6-3d4d-4dac-93f7-d54bdb5dccf2,test,multi-hop,sports,who was the coach of the team that won the nba championship last season?
+383,a18b7683-0d6e-4e47-92cc-4784eec03d0b,test,multi-hop,finance,which company in the russell 2000 index has the highest return on equity (roe)?
+384,4ebbb760-c5ae-4307-9764-567a357f4cc1,test,multi-hop,movie,who is the first actress to play the bond girl?
+385,c2405ead-68ed-4e4e-8ae9-9f1875aa7be7,test,multi-hop,music,what other songs did the artist release in the same year as save me?
+386,75e54c83-f11b-413e-aebc-909bf3d436da,test,multi-hop,movie,who wrote the theme song for the movie ghostbusters (1984)?
+387,00283e38-b411-425f-ad12-b6de87e4dc45,test,multi-hop,open,how old is the oldest currently working action movie actor?
+388,71af3fb4-bb37-4720-bc0f-0aa5232006b5,test,multi-hop,finance,which company in the s&p 500 index has the highest ratio of institutional ownership?
+389,f9be4f0d-def9-45de-96a6-c9ee72ffd190,test,multi-hop,finance,which company in the s&p 500 index has the second highest dividend yield?
+390,5db90d97-9b5a-422b-a46a-ca401cfd2074,test,multi-hop,movie,can you tell me the name of the leading lady who starred in the film that won the best picture award at the 2007 oscars?
+391,3e6f239d-0354-4867-99ef-9542db6a83c8,test,multi-hop,sports,what team does the player who threw the most interceptions last year play for?
+392,30c8be43-be29-486a-b346-90b2ab6990d9,test,multi-hop,movie,who was the director of the movie that won the most academy awards in a single year?
+393,39851c5f-c4ff-43a5-b597-eaa0084e4513,test,multi-hop,movie,what is the name of the show where danny mcbride plays kenny powers?
+394,612d6a91-f8a0-4935-ad7c-b9b09e959fcc,test,multi-hop,movie,what rating did the most popular comedy show of 2023 have on tomatometer?
+395,207250e7-d0a6-4b17-9072-5496c7ff6380,test,multi-hop,music,what was taylor swifts age when she released her debut album?
+396,318361f8-af94-4b0b-8017-c0f04ec1755c,test,multi-hop,finance,what company in the dow jones has the largest market capitalization?
+397,91f3cf34-49bf-4da4-97ce-a04f3fc57467,test,multi-hop,movie,what was mike epps's age at the time of next friday's release?
+398,c5f6d097-614c-4c10-ae8c-19cbfd82d6ec,test,multi-hop,finance,how much does the largest bank in north america have in assets?
+399,83cfd2c8-d469-409d-bd32-24696ca5e21a,test,multi-hop,sports,who was the mvp of the nba finals last year?
+400,158e20f9-c28b-4aa0-b2b3-c961607905c6,test,multi-hop,open,what is the symbol of the constellation that includes sirius?
+401,d46aa330-1279-4dd8-959c-88f402757912,test,multi-hop,movie,what was the budget for the second bourne film?
+402,3a1ba0b8-5e89-4daa-afc4-d6363f91b923,test,multi-hop,open,"what's the name of the actress who played the role of katherine goble johnson in the movie ""hidden figures""?"
+403,af5e9fc5-7db0-495e-96eb-8795107cf84f,test,multi-hop,movie,what was dana ashbrook's age when he/she made an appearance in the aggression scale?
+404,34eb6c76-f818-4bfa-a5c0-5640cb424a55,test,multi-hop,movie,which of nolan greenwald's movies has achieved the highest level of box office success on a global scale?
+405,a56ec940-8c51-4a21-b1aa-adb8eaf6bb75,test,multi-hop,open,"what's the name of the actress who played the lead female character in the tv show ""the big bang theory""?"
+406,5a55dd6b-371b-4daa-a2a2-7df503885d21,test,multi-hop,sports,how far did last year's west coast conference champion go in the postseason?
+407,f71638f4-f282-429b-b545-153a03d5e35a,test,multi-hop,finance,which company in the s&p 500 index has the highest price-to-book ratio?
+408,01a33098-d9f7-4a8a-af9a-38d905bc1fa8,test,multi-hop,finance,which nasdaq stock has been traded the most today?
+409,a3dbc646-1464-4909-9cc5-dc24a0dccb0c,test,multi-hop,open,what is the driving side in ireland?
+410,4bc62eb4-678b-48cc-8e7c-ce5a524f0279,test,multi-hop,finance,what's the average board retainer fee for compaines on the s&p 500 index in communication services?
+411,ddfc9471-4496-4fef-bf05-994233fa4340,test,multi-hop,finance,which company in the s&p 500 index has the highest percentage of green energy usage?
+412,e9751dcf-72ec-434f-9ca8-30a0a72da8fc,test,multi-hop,open,how old is the current president of the us?
+413,365b3655-6fc5-4731-a422-afeb3d4b3750,test,multi-hop,finance,what company in the nasdaq brings in the most revenue?
+414,8dba6448-7a68-43c9-b89a-2848f909465e,test,multi-hop,finance,which bank in the us made the most last year on green debt?
+415,b835c182-65e9-4dc1-8b08-c40ce1c6ca4a,test,multi-hop,sports,who is the starting quarterback on baltimore's nfl team?
+416,311910a7-bdee-4e4c-ab0b-d6cb61abb29d,test,multi-hop,open,what is the abbreviation used to represent the company that owns the new york times in stock market listings?
+417,1cba1106-7e25-4777-84eb-2a214493061b,test,multi-hop,sports,how many epl teams are based in london?
+418,7d02db15-45be-4168-99da-a5e0a48fbd9e,test,multi-hop,music,what is the top artist in the most popular music genre in 2015?
+419,df4e57f0-519e-4ce2-81c2-144985cf1a7b,test,multi-hop,finance,when was meta's most recent vr headset released?
+420,c4388294-a648-414b-8043-adf324f1230a,test,multi-hop,music,"who is the american singer-songwriter who has won 13 grammy awards and is known for her unique blend of pop, r&b, and electronic music, as well as her energetic live performances?"
+421,5a222059-4832-463e-97fb-c3585bb0f41d,test,multi-hop,open,"what's the name of the actor who played the role of harvey specter in the tv show ""suits""?"
+422,7d6ebd01-2364-461c-8086-68c83ff90966,test,multi-hop,open,how long has the current president of the us been in power?
+423,2faf3308-8d49-4cf8-b0c0-f5fdeac0f860,test,multi-hop,open,how old is dave franco's oldest brother?
+424,74519fa3-a8d1-4602-86a0-30f98ebb1ed6,test,multi-hop,music,when did will smith's daughter first release music?
+425,c0cb88b5-1de7-41f3-a832-aee4c3f85412,test,multi-hop,finance,what is the stock price of the company that currently has a higher market cap than apple?
+426,470ed1c7-8a71-4c0c-9be8-bb1fe82ce59f,test,multi-hop,open,what is the elevation of the capital of ohio?
+427,41dea43b-d187-4844-b33a-a46e3879dd96,test,multi-hop,movie,how many locations were filmed in the bourne movie released in 2004?
+428,a019b11a-6b26-4f70-9d3f-20c46005bec6,test,multi-hop,movie,what were the box office numbers for martin scorsese's most recent movie?
+429,d93b3615-3ef8-446f-a635-95b3b7ece245,test,multi-hop,sports,who was the coach of the team that won the ncaa men's basketball championship last year?
+430,0531f5e7-d6ac-4c45-be32-5e530f83835b,test,multi-hop,music,what's the most recent album from the founder of ysl records?
+431,606485ff-517e-4d2e-b5c9-615364d9e613,test,multi-hop,open,"what's the name of the actress who played the role of rachel green's sister in the tv show ""friends""?"
+432,bc1da7f4-87e3-4f8d-9cf0-f48345f2aa8d,test,multi-hop,music,can you tell me the name of the artist who won the award for song of the year in 49th grammy (2006)?
+433,e554740c-201a-4280-a644-d43523a97103,test,multi-hop,sports,where does amen thompson's brother play?
+434,7f73d8aa-585c-4484-900a-0fda6e52cf83,test,multi-hop,open,how deep is the deepest lake of new york?
+435,e4c8023e-adba-4f56-b2b4-ff2343f2c0b5,test,multi-hop,finance,what was the volume of trading in cabot corporation's stock on the most recent day that dividends were distributed?
+436,543d501a-7e5e-4a22-be60-243a3e2225b5,test,multi-hop,open,what is the ticker symbol of the company that owns the buffalo news?
+437,fb551cef-4ae6-47ba-89fd-6f5601f05de7,test,multi-hop,open,"what's the name of the actress who played the role of queen in the fifth and sixth seasons of the show tv show ""the crown""?"
+438,f7ba942f-9c37-40a3-8622-6498331d3603,test,multi-hop,finance,which company in the russell 2000 index has the highest dividend yield?
+439,b2541d0d-d31c-4ecb-8b79-2c1acbc056ac,test,multi-hop,finance,what companies that have reached $1 trillion market cap were founded after 2000?
+440,c34046db-727d-4633-b2aa-85ad0b579c4b,test,multi-hop,finance,which company in the s&p 500 index had the highest number of patents related to renewable energy from 2002 to 2022?
+441,04fd2c98-6531-41a0-8f9f-4af6b7f012ef,test,multi-hop,sports,who was the mvp of the mlb world series last year?
+442,56c7d756-2d72-48bd-9574-9dea576d78e1,test,multi-hop,open,"what's the name of the actress who played the role of the girl character in the movie ""the matrix""?"
+443,4cf45fc4-bb19-427f-bf33-e396da59bbf6,test,multi-hop,finance,what is the current price of the tech stock with highest market cap in us?
+444,e042412e-c4f6-4a2e-b8c2-e550cbb3a144,test,multi-hop,movie,who was the first actress to play the role of a female assassin in a live-action movie?
+445,2ea865f1-f799-4be3-afa6-a7d4aa097ec9,test,multi-hop,music,can you tell me the number of songs released by the artist who won the best new artist in 47th grammy (2004)?
+446,8d3fa211-8f02-4cf9-a8cb-8560f966bbd2,test,multi-hop,music,"who is the american singer-songwriter who has won 21 grammy awards and is known for her powerful voice and energetic live performances, including her hit songs ""respect"" and ""chain of fools""?"
+447,73dba292-d0f1-49c5-ba8b-02eb8b6f0c87,test,multi-hop,finance,on what date did infosys limited last closed at a higher price?
+448,de681882-70b6-4d27-9c22-1cb9955eef34,test,multi-hop,finance,in the fortune 500 which company has the highest market cap in 2010 in the us
+449,8f44d279-42b0-490f-ab04-24dd1a7a47f5,test,multi-hop,movie,what was henry rollins's age when he/she made an appearance in henry rollins: henry rollins goes to london?
+450,d6ed2e39-aa0d-4d1b-a975-f400eb859e63,test,multi-hop,movie,when did the lead actor of die hard get married?
+451,ecd2ce79-321f-4d71-b293-7ac033c57ae8,test,multi-hop,music,"who is the american rock band that has sold over 150 million records worldwide and is known for their hit songs ""sweet emotion"" and ""walk this way""?"
+452,020f4f35-eb92-4e66-b3f4-71a85a3f37c4,test,multi-hop,music,at what age did usher perform in the half time show of superbowl?
+453,03e3957a-3d2b-4386-a89f-1ad106512f3f,test,multi-hop,open,what was the profession of kim kardashian's second spouse?
+454,bcc88678-d327-4792-b6f5-bb7efc33e2c6,test,multi-hop,open,"if i were to visit the capital of hawaii, how high up would i be?"
+455,3da17f00-c6ce-456c-a6ad-87852aac63a7,test,multi-hop,music,how many songs were released by the artist who received best new artist in 57th grammy (2014)?
+456,765b506f-a77a-406e-88ad-05a08b549b02,test,multi-hop,open,what is the symbol of the constellation that includes altair?
+457,671bdf83-1afe-4ee8-bb24-135d010669e0,test,multi-hop,finance,which company in the nasdaq 100 index has the highest number of employees?
+458,61843ef2-b106-4a71-8dca-72c6b483733b,test,multi-hop,open,what is the driving side in mallorca?
+459,fa4b7c02-88ef-45f0-ac2e-cb9f6b7a7892,test,multi-hop,finance,"which company in the s&p 500 index has the highest diversity, equity, and inclusion score?"
+460,ba415fc4-68d2-4054-8fb7-f08909706579,test,multi-hop,music,tell me how old was dua lipa when she released her first song.
+461,280d60d1-f2be-4895-ae73-29461c8f1b35,test,multi-hop,sports,who is the starting small forward for the team that is currently number one in the nba's eastern conference?
+462,9a9bc150-cf7e-4786-ba58-65eb325780c3,test,multi-hop,open,how small is the smallest state in the us?
+463,b139a029-a0cd-498d-b0d0-c558066e80c5,test,multi-hop,finance,which company in the nasdaq 100 index has the highest return on equity (roe)?
+464,6ca6fb54-7eea-4b6c-b63a-339bd8b4be4b,test,multi-hop,open,where did the lead designer of yorick (programming language) receive his ph.d.?
+465,59029c73-beb6-4770-9814-355491d73320,test,multi-hop,sports,what sport did the ufc heavyweight champion's brother play?
+466,950d7584-0b10-40d5-942a-1f23dc41e8b2,test,multi-hop,open,"what's the name of the female rapper who was a judge on the reality tv show ""american idol"" for one season?"
+467,3a4206fb-5cd5-4db1-a330-9b4e5f3b073c,test,multi-hop,finance,which company in the s&p 500 index has the highest ratio of insider ownership?
+468,255b57ed-6a4e-4bab-9bb7-b3e785f4dee3,test,multi-hop,open,"what's the name of the actress who played the role of a queen in the third season of the tv show ""the crown""?"
+469,04f641b1-86c8-4240-9b49-31d40456cd4f,test,multi-hop,open,"what's the name of the actor who played the role of a lawyer with no law degree in the tv show ""suits""?"
+470,909fb375-e924-4f8b-8c9d-b39d2402550b,test,multi-hop,music,what is the name of the bad bunny album released before nadie sabe lo que va a pasar mañana?
+471,fbf01c05-4156-45e7-8144-51bc36a8cb92,test,multi-hop,music,"which feid album is the one that has ""normal"" on it?"
+472,e06676aa-efc3-4763-b196-e105596cc643,test,multi-hop,music,can you tell me what other songs the same artist released in the same year as my time?
+473,3655f42b-4985-429b-b256-4465f7fdb5d5,test,multi-hop,music,who is nicki minaj's latest diss track about?
+474,a8835443-a646-476e-8fd9-96fde9f58c10,test,multi-hop,open,"what's the name of the actress who played the role of a queen in the second season of the tv show ""the crown""?"
+475,4b7edd12-ac60-43df-8e3d-6c8274854f9b,test,multi-hop,sports,what was the date of the ufc event where sean o'malley beat aljamain sterling last year?
+476,73cfb301-e7ed-4746-a1a6-b0d74ecf0741,test,multi-hop,open,at what age did miley cyrus come out as gender fluid
+477,5aec8f2e-84c8-41ed-a213-98c11e83f688,test,multi-hop,finance,which company in the s&p 500 index has the highest number of employees?
+478,1e5a1b84-cf20-4654-b12e-1a6806beb8d3,test,multi-hop,music,how much total in sales did bob dylan's best selling album make?
+479,60084fd7-1889-4194-aab9-38ad898dfcf3,test,multi-hop,sports,how much will the starting quarterback of the cowboys earn this year?
+480,18959f0d-8c9c-4755-9000-f4e26d364c84,dev,post-processing,finance,"what is total amount of income tax to pay for single filer with taxable income of $176,832 in 2023?"
+481,5dc8b9d2-f076-4aca-aeb8-c92727aeea2b,dev,post-processing,finance,"what is the 2023 federal income tax rate for a joint filer with taxable income of $182,089?"
+482,1a61961d-ff2b-4b7f-aceb-05a58428c95d,dev,post-processing,sports,has joel embiid ever played in all regular season games of any season?
+483,34de0f5e-1961-4adb-b321-175b353c3d45,dev,post-processing,movie,what was the average worldwide gross for pixar's movies in 2017?
+484,653adda8-1976-4e03-b986-8966fd950d81,dev,post-processing,open,what's the volume of this if it's 12 feet by 7 feet and stands at a height of 4 feet?
+485,f06259f0-36c9-4074-b528-c779ca96597e,dev,post-processing,sports,what percentage of israel adesanya's ufc fights have ended in a decision?
+486,e300035a-a2e2-4027-9658-6433c8539fb4,dev,post-processing,open,what is the company name of aldi derived from?
+487,409f2091-781f-45bf-a38e-088815ae627e,dev,post-processing,open,how many instagram followers do the top three most followed footballers have on average?
+488,aaaab7df-4fa8-48fb-a665-92e69517402d,dev,post-processing,movie,what was average gross for the first three pixar movies in the us and canada?
+489,f58fa34c-eb94-45fe-b1cf-2c9541869162,dev,post-processing,finance,how much percentage does apple's stock price rise compared to its ipo price using the closing price today?
+490,751a824f-66f0-4c2b-abff-a24f7a140b77,dev,post-processing,open,what film marked angelina jolie's directorial debut?
+491,2d866dcc-5a48-429d-8fc5-9117dfd4395f,dev,post-processing,sports,what was cj stroud's touchdown to interception ratio in his rookie season?
+492,980317cb-23dd-46a6-9167-9f1458f35b87,dev,post-processing,movie,what percentage of pixar 2020 movies came from outside the us and canada?
+493,2aa8ef93-748f-440a-8b88-a7699dcfa1af,dev,post-processing,finance,"how many employees did microsoft have in 2023, compared to 2005?"
+494,19b53f81-e7e1-49b1-b32c-789680ab84f8,dev,post-processing,finance,how old is apple since their ipo when they released their first phone product
+495,8f46c9d8-fd45-415d-aed6-96053a092c71,dev,post-processing,music,what percentage of tencent music users are premium subscribers?
+496,016a9d25-be3b-4896-9714-585fab94e4fd,dev,post-processing,finance,"how much more could i have put in my ira last year if i was 45 and contributed $3,123?"
+497,8f8f83e1-e369-4117-98cd-2469221330ef,dev,post-processing,movie,what percentage of gross for pixar's 2020 movies came from outside the us and canada?
+498,9d45cabd-2832-469b-8491-b5826bd968c8,dev,post-processing,open,can acidophiline be consumed as a beverage?
+499,7a4c6edb-16c8-4e6e-8b98-934ab8570178,dev,post-processing,open,how many animated movies has reese witherspoon been in?
+500,3ff48ac7-5b59-4f17-9c42-44a91f4bf04b,test,post-processing,open,is memory management in rust (programming language) handled through garbage collection?
+501,ef6a5c59-5008-40f1-aeef-849b81701755,test,post-processing,music,what percentage of the year was adele's album number one on the billboard 200 in 2016?
+502,a9ba91ac-6192-4b11-ab81-2ac78d812cea,test,post-processing,open,how many goldfish should i keep in an aquarium at once?
+503,98fb7a12-ca27-467a-9721-c653aef70f1d,test,post-processing,finance,what percentage of the dow jones are financial services companies?
+504,f84c576e-9e43-4b96-8303-ebf95bcd0896,test,post-processing,sports,what percentage of israel adesanya's ufc fights have ended in a knockout?
+505,225a0161-97f1-4e3e-b556-29948cf7e071,test,post-processing,sports,what percent of last season's f1 races were won by max verstappen?
+506,c5cbaadf-effe-498e-88c0-460c1d817399,test,post-processing,open,how much more did tyler perry make over brad pitt in 2022?
+507,80365e4f-795e-4039-8afb-b7a8e8d54285,test,post-processing,movie,what was the average budget for all movies in the harry potter series?
+508,9702f555-ed1c-4a9b-a5ac-5812fef4a3ec,test,post-processing,open,how many cups of water does this 24 ounce bottle hold?
+509,fa38b3aa-69a6-466d-912e-2c1b203afcc4,test,post-processing,movie,what is the average gross for dreamworks movies released in 2022?
+510,3e9085f3-8b0f-4a21-aef0-cc5f675ebfce,test,post-processing,open,what is the etymology of haribo's name?
+511,461bb1ce-c717-4522-8ec0-cb20671c5bb1,test,post-processing,music,for how long did rihanna take a break from making music?
+512,bcc1b26d-c642-4df4-8262-a913f5a94371,test,post-processing,finance,what is the market cap of tesla when they did their most recent stock split
+513,65305e84-397e-4604-a8eb-730640453576,test,post-processing,movie,what was average budget for the last three pixar movies?
+514,74ec83d9-0ebc-4f5e-b738-7cffbf262e74,test,post-processing,open,what's the cooling source of the koeberg nuclear power station?
+515,6661fe49-f687-47f2-b16e-bf3c06de9d9c,test,post-processing,finance,"how much do i pay in interest this month on a $2,000 credit card balance that has a simple annual interest rate is 14.99% per annum?"
+516,3f1c6517-d766-42bb-a9f4-3f31d6080190,test,post-processing,music,what's the ratio that apple music pays artists per stream compared to  spotify?
+517,4143558e-4cdd-4718-8893-00dd31597c41,test,post-processing,open,is paneer drinkable?
+518,d5e6eeb0-103d-4917-8be8-5b8e82d30ae4,test,post-processing,open,how many daughters do ryan reynolds and blake have?
+519,570f6934-c479-4753-a7b5-e344fd3de301,test,post-processing,sports,how many points behind are arsenal from the league leader?
+520,e9f0f212-0c61-45fd-896c-e8393e8eb603,test,post-processing,finance,how many years after reaching $1 trillion market capitalization did it take apple to hit $2 trillion?
+521,0381f083-8c0d-4d65-bbf4-08d57ebf1582,test,post-processing,finance,what was the average amount spent by amazon on their three largest acquisitions to date?
+522,3472d7a6-0360-402f-96cd-64a3006e1572,test,post-processing,music,"what percentage of the year was ""black beatles"" the number one song on the billboard 100 in 2016?"
+523,f128b2c9-b4dd-4ff4-8baa-4493ac60caa6,test,post-processing,movie,what was the average gross for all movies in the harry potter series in the uk?
+524,09f0679a-e9f1-4e47-b92e-10aa39f0b86f,test,post-processing,open,was mengkuang dam being utilized in 1983?
+525,40153335-f63a-444f-b680-ec7c0f23d90f,test,post-processing,music,how much percentage has spotify's subscribers increased by since 2021?
+526,9628a926-9f8b-446c-81d4-ebdc9bf54960,test,post-processing,sports,how many games did anthony davis miss in the 2021-2022 regular season?
+527,14168eda-1c2e-42e3-a3b3-25a421b865c9,test,post-processing,open,what's the area of this room that's 17 meters by 66 meters?
+528,25506021-2a89-4455-a918-61b061e7b260,test,post-processing,open,how many tablespoons of sugar does this recipe require if it uses 2 cups?
+529,7bb29eb4-12f9-45f9-bf8a-66832b3c8962,test,post-processing,sports,how many 3-point attempts did steve nash average per game in seasons he made the 50-40-90 club?
+530,e588ec25-c9e8-4354-aead-4448c92fdda6,test,post-processing,open,where is this call coming from if the zip code is 213?
+531,9d0cfe92-ce58-41d4-884e-95db9f8953bf,test,post-processing,sports,how much did israel adesanya earn on average from his ufc fights against alex pereira?
+532,edfabf63-1ad8-4540-ab7f-0acd83260952,test,post-processing,open,does ml (programming language) have a garbage collection mechanism?
+533,291e665c-c708-4d3d-8b9a-8799cadc0305,test,post-processing,music,what's the percentage change in spotify premium subscribers from the start of the 2015 fiscal year and the end of the 2020 fiscal year?
+534,3690ea82-ed89-49a2-9533-652502cc963a,test,post-processing,open,how long would it take for five migrations of lesser striped swallows?
+535,59241775-8bcd-436b-9c99-04ced1031345,test,post-processing,sports,how many seasons in his career did tony romo play and start in every game?
+536,b31a5f40-f448-44cd-afe8-080970f0ce90,test,post-processing,movie,what is the average critic score on rotten tomatoes for the rush hour movies?
+537,6ed2f16e-b716-451a-bade-161576da4250,test,post-processing,music,how many streams on average for the top two streamed artic monkeys songs on spotify?
+538,07d2759b-8b34-48cd-85ab-71ee4e50a08d,test,post-processing,finance,how old is apple since the company ipo when they release their most latest released product in 2024
+539,863a9908-e09d-46a6-8106-36e8290be79d,test,post-processing,open,is python (programming language) garbage-collected?
+540,27b27aaa-e97a-4521-8e4b-92568e6f99cb,test,post-processing,music,what was the average annual revenue for music streaming from 2020 to 2022?
+541,50eb98b3-f170-41e8-afa9-3a6f44f9c42d,test,post-processing,sports,how many receiving yards did christian mccaffrey average per game in 2023?
+542,e6b1f088-a55e-41bd-93ce-0576af64f007,test,post-processing,movie,what was the average opening weekend sales for the black panther movies?
+543,c0b05185-708e-4866-97b6-502e9e7d81cb,test,post-processing,finance,"what is my effective tax rate if i paid $14,625 in taxes with a $100,000 income?"
+544,3e13a713-25e0-4e25-b31e-bdf198d36ddb,test,post-processing,open,which was the largest city in washington state in 2006?
+545,e07ba7d2-31c9-4add-bae4-469a17959c68,test,post-processing,music,how many more monthy listeners on spotify does the weeknd have than taylor swift?
+546,8a26a9a3-1928-4d63-8db0-eb281ac7346a,test,post-processing,open,"who ordered the building of the blue mosque, tabriz?"
+547,a42579e7-b736-4e01-86fa-45d5e4ca661a,test,post-processing,open,was los esclavos dam utilized in 2005?
+548,12b8b06d-2822-4b5f-84c4-f6f2f92fca64,test,post-processing,music,how much has spotify's user base increased by since 2020 in north america?
+549,90d8f146-3a13-4929-8c51-baea3b388553,test,post-processing,movie,how much more have action movies grossed than drama movies in the us this year?
+550,1033305a-2c5c-4ccb-9b9c-b8a7e9e43113,test,post-processing,movie,how much did each toy story movie gross on average?
+551,27e0cabb-842e-49f4-87a9-4438230e058a,test,post-processing,open,how many dog life spans are in a single human life span?
+552,3c9ced00-7204-4bae-b218-a03917b014e6,test,post-processing,movie,what was the time gap of the release dates of matrix 1 and matrix 2 movies?
+553,6c0e94c8-03a1-4197-aa85-826090493fc9,test,post-processing,sports,how many strikeouts per inning did shohei ohtani have in 2022?
+554,a83450b2-fbb1-438e-8ad6-215232315500,test,post-processing,music,how many more spotify streams does the weeknd have on his most played song compared to the second?
+555,50d7eef5-b9b0-483a-a07b-51bf9142b15a,test,post-processing,open,which year did oprah reach $340 million net worth?
+556,20f54812-d66f-44a4-92a3-38fd52708f63,test,post-processing,finance,what's the profit percentage on a stock i bought for $322 and sold for $698?
+557,d8b9f667-054a-4aaf-bffe-48f03daae3cc,test,post-processing,open,what's the cooling source of the chernobyl nuclear power plant?
+558,389f9ba7-846f-4276-a466-e83f7dfd4879,test,post-processing,open,who was responsible for initiating the construction of the badshahi mosque?
+559,06511362-0742-4608-8fdf-d192d0d53743,test,post-processing,movie,what is the average gross for the top 3 pixar movies?
+560,e1c2208c-e2f0-42b4-8d29-685c32cde2c8,test,post-processing,open,how many years older is khloé kardashian compared to her youngest sister?
+561,5118ac04-0782-4e94-822d-01ef38f26209,test,post-processing,finance,"if i take $2000 in four years with annual interest rate of 10%, what is the present value of this amount?"
+562,bd59f4e9-e5eb-49f1-af0a-333bca58c48c,test,post-processing,open,how much did the more popular wholesale store make in 2020?
+563,8d6bf9c6-ee6a-4e67-9a8d-9cff95c1739d,test,post-processing,movie,how many more ticket have been sold for action movies than drama movies in the us so far this year?
+564,a7aa5cf7-c2cd-434f-aee7-b3a9be5c0b36,test,post-processing,music,how many sales did daddy yankee average in the us on the albums barrio fino en directo and barrio fino?
+565,fc6102a1-c320-43da-98bd-85ffb23abb34,test,post-processing,finance,how much of the total cryptocurrency market cap is ethereum?
+566,aa813da1-481f-4fb2-89ef-2bc8c2da4dba,test,post-processing,music,how much have digital album sales decreased in the us from 2013 to 2019?
+567,b69a7394-0b2a-4ebf-a723-676a623600bb,test,post-processing,open,"who played a key role in the building of the jama masjid, delhi?"
+568,183c7979-cdef-48c7-9183-b08c5ec4900d,test,post-processing,finance,how much is tesla's stock price down from its all-time high?
+569,1c682a75-335c-4a83-a580-9f582a13c7ff,test,post-processing,open,what is the source of the cooling system for the almaraz nuclear power plant?
+570,72c9aaac-60fa-4886-87bc-52f3d919ace3,test,post-processing,open,did wawa dam play a part in 1990's operations?
+571,c52292a9-8d5b-4fa5-9d15-752c1c95d7e5,test,post-processing,open,what's the average following of the top 3 most followed musicians on x as of jan 2024?
+572,fcd80f90-7a01-4149-a493-c14be907c4a7,test,post-processing,sports,how many regular season games are left for the boston bruins?
+573,a2d74fbe-09e2-4d2d-8b78-86ac0bf498b5,test,post-processing,finance,how big is the market cap of the new york stock exchange compared to the london stock exchange?
+574,a6f80f35-c75e-4433-9bc9-070af91afeeb,test,post-processing,finance,what was amazon's average annual revenue for the past 3 years?
+575,a0bb6352-121f-4c09-84be-01a8df60174a,test,post-processing,open,how many more instagram followers does kim kardashian need to pass her sister?
+576,3ab49325-985e-444c-be8b-0fa8f6f7a554,test,post-processing,sports,how many games behind from the last playoff spot are the jazz?
+577,f2e5f13b-7f0a-4474-81e0-0aaa2391251d,test,post-processing,open,what's the average net worth of the wertheimer brothers?
+578,dee6fabf-56c2-4f5a-8df7-1090c20515de,test,post-processing,open,what is denis villeneuve's most monetarily successful film?
+579,e23a69f8-6c97-4fef-ae42-15ea01b20cf7,test,post-processing,finance,how much has nvidia gained in market cap since the end of 2023?
+580,621db4e6-ddad-4935-b375-7c0c577f07d6,test,post-processing,open,what's the temperature outside in celsius if it's 66 degrees f?
+581,8f8b7207-3e87-41b5-9928-b43112b7f7ba,test,post-processing,music,how many premium subscribers did spotify gain or lose from the beginning to end of the fiscal year 2022?
+582,faf1e1d2-0bf0-4674-a111-58b6f5badc25,test,post-processing,open,what is the company name of mevgal derived from?
+583,fed58c22-95b2-4b60-befb-222e3ec1d71f,test,post-processing,open,how many cups liquid is in a quart
+584,f8ccd536-93f6-4c81-ae02-b3b64ab35be6,test,post-processing,finance,"if a company's shareholder equity is $76 million and they have $79 million in liabilities, what is their debt-to-equity ratio?"
+585,dca3fb08-48e8-4be0-b2bc-1e7c60536360,test,post-processing,open,what was the distance traveled if it went at a speed of 87 miles per hour in 30 minutes?
+586,3732d219-a082-4261-9402-524900da247e,test,post-processing,open,what was the most popular dog breed in 2005?
+587,c41d6a1d-7942-4a90-b3f7-6244531c1a01,test,post-processing,open,is ricotta drinkable?
+588,097faedb-597e-46db-af53-15855dcf4f69,dev,set,sports,which athletes have won olympic gold or silver medals in both the summer and winter games?
+589,9263d16c-88a7-408c-9679-56afbe542fa4,dev,set,movie,what were 3 of the most watched halloween movies of all time?
+590,9b0c4d32-6493-4a2e-bbd6-d026112601dd,dev,set,open,name the last five albums by taylor swift.
+591,37a9c7a0-ed78-4bc9-a772-481c836d226a,dev,set,sports,which players have won two consecutive super bowl mvp awards?
+592,ac242919-01c2-4563-a0fe-44cf59c7046c,dev,set,movie,who were the producers of the movie paul blart: mall cop?
+593,08d22d4e-96f4-4420-be10-10cbc754e7a9,dev,set,finance,what are google's three largest acquisitions to date?
+594,9d92995d-ea02-4f86-a991-49eb0a01e159,dev,set,sports,who are the last three nba first round draft picks from santa clara university?
+595,b0701b79-f6c2-422e-a94d-11309c0ca672,dev,set,open,"based on sales, what are three most popular books in 2023?"
+596,f5be59fe-8aa9-43d2-8633-98a15a9954b1,dev,set,finance,give at least 4 etf providers that has under 50 funds
+597,4f79acf6-c0da-4e17-86a5-740e8ce8693e,dev,set,open,what are the names of kris jenner's children?
+598,5a16e99b-4072-4559-bd72-d9e4ddff828f,dev,set,finance,what are the top 10 holdings in spy?
+599,ed56c927-8806-4dc4-a8ca-5cde2a1303d4,dev,set,sports,which players have scored at least 32 goals in a single epl season?
+600,0f0dbdb7-5dd7-4fcd-ac76-5f3b3cbf0382,dev,set,music,which bands was johnny marr in?
+601,2f16e9d7-d986-489a-8d83-97686a4f0634,dev,set,open,what are the area codes of denver?
+602,6c44f37c-bc93-4e24-a2f1-74c41cc0e135,dev,set,music,who are the members of neutral milk hotel?
+603,ed3072aa-a17e-46a0-96c7-0e5e55448998,dev,set,finance,"what are first ten companies in the dow jones, sorted alphabetically?"
+604,10a85abb-b0cc-4565-b576-8dd9595cadff,dev,set,open,what is the term for the highest mountain on each continent
+605,554b4ff3-6fbb-4026-9e27-0af23ad7cdd0,dev,set,sports,which players have won the nba finals mvp award at least three times?
+606,fa41581c-5f26-4b58-821b-685ebf148cf4,dev,set,movie,what are the names of all the movies in the chronicles of narnia franchise?
+607,18beb876-ae96-441b-b31c-2cd6eff22cfa,dev,set,open,who are the founders of whitestone cheese?
+608,0c6fe772-56e8-4b44-a3ae-e09a7f9a65fb,test,set,open,can you tell me who founded waitrose?
+609,ae62345a-afa5-4982-b4da-c4853f7fe3f9,test,set,finance,give at least 3 etf providers that has over 100 funds
+610,cdceb76e-dd48-4b63-971c-031156f525f7,test,set,open,"what are the state birds of maine, idaho, new mexico and california?"
+611,cffd08de-e949-4398-a1e0-9d30219db7c5,test,set,finance,on which days in the first week of january 2024 did ntrb's stock price close higher?
+612,7ef13187-730d-4a5e-ba80-57262c55e15a,test,set,music,who are the members of the band mgmt?
+613,9558e70e-d6bb-4679-92cf-5e3de86dd348,test,set,sports,what are all the positions in basketball?
+614,09fdc84b-dddd-4d2d-bfa9-e542069e76ff,test,set,open,who has dwayne johnson been married to in the past?
+615,d5ec74cd-23b0-477a-b7c3-abe36416ce24,test,set,movie,what are the names of all the movies in the fast and furious franchise?
+616,97709277-bc5d-4235-9cc7-f0e162ce4791,test,set,music,list the members of paramore
+617,cd9072a7-b8c1-4ded-96fa-4a57ff2d2200,test,set,music,"who were the members of the band the cure during their ""disintegration"" era?"
+618,1cb06dcb-918c-4a61-afa1-fc299f1ca4ce,test,set,music,what are the last three albums released by shania twain?
+619,0706fe40-1baf-4ceb-a0c2-3156b9af015d,test,set,finance,what companies were added to the dow jones industrial average in august 2020?
+620,818b8ba4-2a10-4c48-abc7-d9eb2f5f5489,test,set,finance,what are the different industry groups within the information technology sector?
+621,8b3ee5e1-386d-4751-8313-4862433798fe,test,set,sports,who are some notable nba draft picks from 2011?
+622,8a0e022e-571a-482a-b982-ee8a5f0c95b5,test,set,open,which children does arnold schwarzenegger have?
+623,27231a13-4d1f-46e7-a538-063e477afd3c,test,set,finance,what are meta's product segments?
+624,787795e8-14c5-4f9a-8a8f-4a39030340e7,test,set,open,what are the 4 smallest cities in the usa?
+625,dbdc02ab-3db3-4262-9fa1-502532606c93,test,set,movie,who were the stars of living in bondage: breaking free?
+626,b76308d4-58c3-457d-89d1-65734aeea847,test,set,music,what are johnny cash's top 3 selling albums?
+627,6ce135be-7576-43a1-88dd-c69d570d52d3,test,set,sports,who are the top 3 countries with gold medals in the olympics?
+628,f50b2859-168c-4e5d-90cd-ee41a0db09b0,test,set,music,who are the current members of the band linkin park?
+629,a491bd1b-ea45-4f94-8fa3-95850d319d77,test,set,sports,who were top three highest scoring wide receivers in fantasy football last season?
+630,be23db7e-f8cd-4c69-9bbd-7040eeccee78,test,set,music,which awards has beyonce won this year?
+631,d1ca64d8-e2bb-48bd-bf90-edbc807f6d75,test,set,movie,what are the names of all the movies in the maze runner franchise?
+632,00089066-b0f2-43aa-88a4-08c74fbfbe05,test,set,sports,what are all the soccer teams owned by red bull?
+633,a8e345c8-00d6-4845-9661-2ae439382caa,test,set,open,what movies did emilia clarke play in last 5 years
+634,cfefcdf0-161f-4878-832d-995e3693ea9a,test,set,music,who are the current members of the band eagles?
+635,9ef005c2-cb7e-48db-8461-b0e1e75f72c2,test,set,movie,what are the five highest-grossing movies at the box office directed by nancy meyers?
+636,7684e524-5654-439c-90ba-b95797744d3d,test,set,open,who are the owners of the gundremmingen nuclear power plant?
+637,3bf57361-f92e-490e-8ead-d3e3ac0e3100,test,set,finance,which dow jones companies are down at least 1% today?
+638,dee786fe-96d0-4de0-ba99-9dfbc032cd53,test,set,sports,can you name the teams that were victorious against miami heat during 2021-12?
+639,5bfdcc4a-5cb4-4783-8907-8a38c55ecc91,test,set,movie,what are the names of all the movies in the divergent franchise?
+640,f9a2d836-962c-45b7-9ea8-aea1cb78a52f,test,set,sports,which nba teams have had doc rivers as their head coach?
+641,7b69b47d-283f-47c7-b4e7-92f4603c89be,test,set,sports,which years did the boston celtics win the nba finals?
+642,15a90660-6a67-475e-bf7d-07c3131b3db8,test,set,open,top 3 us states with the most billionaires.
+643,926f98a8-0b35-47fa-903f-fd768aa738f5,test,set,music,"who were the lead singers on the album ""dark side of the moon"" by pink floyd?"
+644,b7b24452-9c1a-4276-afa8-62fd6c7acf35,test,set,movie,what movies are coming out in july 2024?
+645,e36dbd84-57aa-4ac4-a7e4-bccf90c0bcec,test,set,open,i need to know the area codes for the atlanta. can you help?
+646,d7258314-a55e-42f5-a8e8-3e2982f50dbe,test,set,movie,which actors were nominated for best leading role in 2022?
+647,de2f0a4c-5ba5-437e-b2b0-942633585855,test,set,sports,which female boxers have won world titles in at least three different weight classes?
+648,a89dc09c-ca76-4821-b4aa-9b27d45f0268,test,set,open,what are the primary two languages of florida?
+649,297af9ae-a4dd-4a12-b7e8-e2355f4aaf5f,test,set,sports,which baseball players have hit at least 700 home runs in their career?
+650,14015d39-b98d-48ee-bc32-b7c38c8c6951,test,set,movie,what are ben stiller 3 most recent movies?
+651,25fef474-a055-4b5a-9e04-8846475d7124,test,set,finance,what are top 3 most active stocks today?
+652,d6bc7e13-a355-45cc-b1ee-0f1491888694,test,set,sports,which teams have won against phoenix suns during 2022-12?
+653,182772fe-c27b-42b2-a105-383b5bff8917,test,set,movie,what pixar films were released after 2017?
+654,c26d3df3-666f-4d2c-9099-4363b8546e84,test,set,music,"who were the original members of the band the rolling stones during their ""beggars banquet"" era?"
+655,fb2a00e0-402c-405e-ab04-eccd597b5e07,test,set,sports,what teams are part of group c in the 2023-24 uefa champions league?
+656,7b5809c8-1590-4ada-9a6e-367ed5a2fd3f,test,set,music,who were the first members of the band santana?
+657,503bb259-cafb-4a36-972b-480cc4ed52cb,test,set,music,who were the members of the band led zeppelin?
+658,f18c68ee-cfd0-4e1e-8ceb-1f89ca440384,test,set,finance,give at least  3 etf funds with over 1 billion total of assets
+659,89f17c4e-2d67-4fbf-be3c-0b24977ceb92,test,set,sports,"during 2021-12, which teams were able to outplay philadelphia 76ers in their head-to-head matchups?"
+660,5956fbee-fb4a-46a6-ab83-1d4fb2518353,test,set,movie,who plays the officers in superbad?
+661,6fa66b94-35eb-4e8b-a85f-bf2d77bf6cf1,test,set,sports,which male boxers have retired undefeated?
+662,a4f3e2d7-ea54-429c-9a69-84cfd069f886,test,set,open,what are the first 3 largest continents in the world?
+663,e0663748-fff6-4a8f-9b35-8032a27f67b8,test,set,movie,what are the names of all the movies in the marvel cinematic universe (mcu) that have won an academy award?
+664,468387e9-8d0c-4b5a-9912-2c116fbca612,test,set,music,who are the members of the band kings of leon?
+665,71db9b21-20f7-4a3e-97d0-20587f698233,test,set,music,who are the current members of the wu-tang clan?
+666,51ec5e6d-cba4-4ae2-bf30-7cd02c25ade6,test,set,sports,which soccer players have scored at least 50 goals in a single season?
+667,abffd943-4d3f-4d51-83fc-8d4f3901d17a,test,set,sports,which boxers have won world titles in at least seven different weight classes?
+668,bc6c4095-8843-42f1-ad1e-84c2aa4f6716,test,set,sports,which years did the boston red sox win the world series?
+669,d1ccf4bf-0507-429c-a7d3-b5d5eefd14c3,test,set,sports,which clubs has cristiano ronaldo played for since 2010?
+670,e7014c31-9328-4045-ac11-c6de278fc458,test,set,music,what are fireboy dml's five most popular songs on spotify?
+671,5154cd2b-bc9f-474e-8a91-c3212bd0e6df,test,set,sports,which female boxers have retired undefeated with at least 20 wins?
+672,259a2f96-3c32-491f-a388-b903bf75adcd,test,set,sports,"in 2021-12, which teams were able to take down houston rockets and come out on top?"
+673,2f81073d-d1d2-4d9c-928f-a9f45b44abb8,test,set,sports,"in 2022-12, which teams were able to defeat miami heat in their head-to-head matchups?"
+674,35f62d5a-b272-4811-8def-52e5b8509d32,test,set,music,who were the members of the band aerosmith?
+675,3183f25b-f868-4352-b605-9158829561d1,test,set,sports,what nfl teams have never made the super bowl?
+676,2334e396-9528-4fd2-ab5b-6c6f677d694e,test,set,sports,what teams are part of group e in the 2023 fifa women's world cup?
+677,4599a9a2-f9b9-418c-959f-84c39afc9e26,test,set,finance,what energy stocks has higher market cap than shell company in the whole world
+678,085d8971-5d3a-4d23-bb24-ad9557109dcf,test,set,finance,what are the different sectors of the european market?
+679,d485ada7-6f08-463b-a72b-a6efdaf2bbbf,test,set,sports,who did the kansas city chiefs beat in the 2023-2024 playoffs?
+680,e6cacb39-b2fc-4585-8410-69bc9b07f216,test,set,sports,"which tennis players have won the grand slam singles title in all four categories (australian open, french open, wimbledon, and us open) at least twice?"
+681,ecc783dd-3515-4582-b50f-f7ad44be947a,test,set,movie,what are the years that each charlie and the chocolate factory movie came out?
+682,4edc2702-7f25-4150-b4c1-454c72a567e6,test,set,movie,which movies are featured in the movies that made us on netflix?
+683,3e967ed8-3140-400b-b57a-d00ad9a36a0a,test,set,open,who served as the second-in-command to president franklin d. roosevelt?
+684,2db7590a-ff6e-4d4a-9ab0-9d051d49b610,test,set,open,what are michelle yeoh's top 3 rotten tomatoes rated movies?
+685,03f7df17-5acf-4123-ba27-74ecfe09a2c7,test,set,music,who were the original members of the band the beach boys?
+686,cad5cb70-f29b-4d56-bf05-d457b35beb16,test,set,open,can you list isla fisher's kids?
+687,074ec17c-e14b-4671-abb4-51c0b833758d,test,set,open,what are the names of george and amal clooney’s twins?
+688,c632eda4-916f-4fdc-a953-4b5e2dc64be9,test,set,finance,which companies had the three largest funding rounds of 2023?
+689,dbc50943-8a77-45ff-8e82-d0dfb901f83c,test,set,open,what are leonardo dicaprio's last three movies??
+690,d061f0f9-ea1c-4162-88f9-a5dc7e301c2f,test,set,sports,"which female tennis players have won the grand slam singles title in all four categories (australian open, french open, wimbledon, and us open) at least twice?"
+691,d78eb0dc-3742-45c4-8082-0c6511298acb,test,set,movie,what are morgan freeman 3 most recent movies?
+692,05100ff4-ff23-43d1-96fb-78e0fa3b1bb0,test,set,sports,who are the top four goalscorers in laliga history?
+693,35b04814-84e0-4ffe-854b-945ef562163a,test,set,music,who are the top three artists with the most monthly listeners on spotify currently?
+694,1eca9555-5669-4942-9ee9-7f4df03bbab3,test,set,movie,which films were shot in toronto in 1995?
+695,8b2c96c3-ec2b-4de1-8167-6ab35b8df1a0,test,set,music,who are the bandmates for the band fleetwood mac?
+696,a9a27309-722d-466b-a961-f4132237d8f3,test,set,open,who are the composers of 1982 maze game dig dug?
+697,359a998c-2d96-4f6e-9de5-26a5e143c2e4,test,set,finance,"what are the stock exchanges operated by nasdaq, inc.?"
+698,b770e232-4d4d-41db-8491-35526f041e78,test,set,music,who are the members of the band the 1975?
+699,19472e27-6abe-40cb-8610-5e4291d20791,test,set,finance,which days in the last 12 months saw the distribution of dividends by fax?
+700,89f6f1db-cc91-42a5-a901-d3d5cbf9256c,test,set,sports,which teams managed to overcome golden state warriors and emerge victorious in their games played during 2022-12?
+701,fc742148-e7af-415c-b520-fad57335bfe4,test,set,open,can you list idris elba's kids?
+702,756c6674-9d09-4c26-9feb-417770c9e800,test,set,open,what is the name of the mountains in montana
+703,fe21a248-0ccf-4091-af0b-67f6836c6b38,test,set,open,what are the 3 most recent awards has steven spielberg won?
+704,e3068a1a-0aab-4fb0-a79a-4756f22b8bb5,test,set,music,who were the members of the band green day?
+705,21bc05e9-b9b7-46c8-b1ad-5e251db7fcbf,test,set,music,"from 49th grammy (2006) to 51st grammy (2008), who were awarded as the best new artist?"
+706,85fc69e4-e302-4599-b2be-c066597ae34b,test,set,movie,what are three tv shows returning for new seasons in 2024?
+707,27f1b064-d2b5-40dd-a8d0-cb868e137868,test,set,music,what did brian may play in queen?
+708,639a6973-5e13-40f8-ae24-dae6561afbac,dev,simple,movie,which movie won the oscar best visual effects in 2001?
+709,b95ca165-385c-4710-a5b1-a94d76c99870,dev,simple,open,what is the tallest skyscraper in the uk?
+710,63cd483d-e0ee-4b9a-96d6-cf5ccd5b6f54,dev,simple,movie,what's the language that the bourne ultimatum was released publicly in?
+711,8fda5f3e-e92e-4040-a330-4d41a864273b,dev,simple,movie,"in 2011, which movie was awarded the best documentary feature honor at the oscars?"
+712,65d5c254-0eab-4ed8-b819-e4a4be7abacb,dev,simple,movie,when was the birth of michael bay?
+713,cd2a6a07-04c5-46d3-b5f6-34e8fcd18e73,dev,simple,finance,what is the latest stock price of rcm today?
+714,7caa1e1c-d95a-4911-adf1-09ec1df5b982,dev,simple,finance,i'm interested in finding out the p/e ratio of pkst. can you help me with that?
+715,08a02c19-6f1c-415f-8bf3-bb5eec27ab2c,dev,simple,music,what country does elvis presley come from?
+716,adb9f611-679e-4dfe-b0c9-72ae2092b79f,dev,simple,movie,"what is the name of the city where the events of ""the dark knight"" take place?"
+717,164cce18-533e-4357-b884-91688f11abc8,dev,simple,sports,what's the name of nashville's hockey team?
+718,743280f5-0ea6-4e44-a570-df0f8911976c,dev,simple,movie,what was the original language that extortion came out in?
+719,5cc81cef-c6b0-4276-9406-2bfb2bda992a,dev,simple,movie,on what date was death race: inferno initially released?
+720,10b956b5-c7f8-4392-a9a5-8f2a5958daab,dev,simple,finance,what is the total market value of stk's outstanding shares?
+721,67616e0e-2edb-47c1-a4a2-0bdb35df9334,dev,simple,finance,can you provide me with the most recent stock price of royalty pharma?
+722,def6dd52-1405-48ac-bf82-6ef1b9429f75,dev,simple,finance,what was the trading volume of erf on the previous trading day?
+723,00255b3e-abb0-4a1d-9222-866460a52962,dev,simple,open,which college did denzel washington attend?
+724,3e90651b-cfdb-4bf7-8023-8dc3b1e5ea68,dev,simple,movie,"can you tell me the date of birth of harold ramis, the renowned moviemaker?"
+725,8163a6f0-3238-4a69-ba60-a4a06090bc6f,dev,simple,movie,"in 2004, which animated film was recognized with the best animated feature film oscar?"
+726,658c180d-86ec-4b2b-b6ae-4ce334255539,dev,simple,finance,could you provide the earnings per share for aptmw?
+727,929f4004-dfa8-4d11-a386-74b1a55b1be2,dev,simple,open,can i make sashimi with slow cookers?
+728,5a369ef1-ed17-403e-a7c1-0b3dacc404c1,test,simple,movie,who was the director for great moments in aviation?
+729,b86f9c96-e9c4-468c-bd47-7db0ded84934,test,simple,finance,"on today's market, what is the price of rcl's stock?"
+730,303dbc91-0bde-47f9-b0a9-c1cf7f2ca9b9,test,simple,movie,was the smurfs 2 came out originally in italy?
+731,113aa5a5-64aa-4803-9e01-5cbb472a3472,test,simple,open,"i'm curious, how many towering minarets does charminar have?"
+732,132e5137-94f8-49eb-8177-3445f57a6fb1,test,simple,movie,is the nutcracker and the four realms the official name of that movie at first?
+733,fe41f664-da88-45c9-aed6-507327f130c8,test,simple,music,how many number one hits did taylor swift have?
+734,e2941d28-c26e-4d88-97ef-a0ecf42f5653,test,simple,movie,can you tell me when pitch perfect was publicly accessible for viewing?
+735,617dd3d8-d93e-4262-bb68-0e901e556812,test,simple,finance,what is the earnings per share of gamc?
+736,4c8a4d33-c11a-44aa-a4ce-9586c0f9c0d4,test,simple,finance,what do you mean by the secondary market?
+737,08d2c81b-f627-4de9-a142-fdd585f45cd6,test,simple,sports,how much does a super bowl ad cost?
+738,22325aa4-d63c-4229-b81d-c8d9b07c507e,test,simple,open,what is the death date of edward hopper?
+739,bc83ee43-6b90-4074-abc5-77313da80d82,test,simple,finance,"on the previous trading day, what was the lowest stock price of lensar?"
+740,019d8522-68f2-4686-ae49-0690636e2a6e,test,simple,movie,can you tell me the birthday of fanny howe?
+741,fa778479-1abb-4a06-8592-7f1ef02567f9,test,simple,movie,which movie claimed the oscar for best visual effects in 2001?
+742,68edbb40-0eab-41d7-8a03-70b4528b2c24,test,simple,finance,what was the stock price of fexdr at the close of trading yesterday?
+743,4afd82c6-af57-41b2-9848-f0ec9479efd5,test,simple,movie,can you tell me what the lodger title was originally?
+744,d3cc29cf-de2f-4929-9541-8cac851efd12,test,simple,finance,"on the last tuesday, what was the opening stock price of gladz?"
+745,ca01c6d1-da8a-4c56-a511-53020380cb5a,test,simple,movie,"what movie's visual effects were considered the most impressive by the academy in 2006, winning the coveted best visual effects award?"
+746,0a56850a-08e7-4640-a12a-460533743759,test,simple,music,how many members does the teknoist have?
+747,1a1005cb-07f6-4a64-97e7-4760cde1884a,test,simple,movie,in what language was dead meat released?
+748,7b267839-848a-409c-b74e-33ce86d3f5a6,test,simple,music,what's the date of after 7's last song/album?
+749,12a47336-9e10-4a00-a94b-fade06d41eb8,test,simple,music,"who sang the hit song ""thriller""?"
+750,8692454d-7dff-4a9a-9aa1-42e78b21d218,test,simple,movie,which year did praise band: the movie originally releasse to the public?
+751,1d3ef834-409b-420e-a6c3-d2867e36c3a2,test,simple,movie,what's the worldwide box office revenue for duck?
+752,e970c5b3-ff16-4e18-9d75-3d41a2e63509,test,simple,finance,what is the total market worth of indb as of today?
+753,08ad6300-4bac-489d-a50d-78471e078b36,test,simple,movie,"for worldwide box office sales, what was touching the void?"
+754,463d8fb9-dfe6-4ff8-9366-0dbd62554a16,test,simple,movie,when was a special evening with elton john released for public access?
+755,d3523d8d-0446-483d-b7cc-61e916e07af1,test,simple,finance,"for this week, what was the average daily maximum stock price of ilag?"
+756,429768c8-5b22-41ab-b95c-dd8b975dd596,test,simple,sports,who was the comeback player of the year in the nfl?
+757,81cbc655-6af8-4947-ab5d-6d95a03c1aac,test,simple,finance,what is treasury yield?
+758,30a3ab8f-c286-4d85-85a0-fc21280c2c9b,test,simple,music,what are the three most recent releases by imagine dragons?
+759,e29fc68b-b0ee-4e93-b5d3-692728256db9,test,simple,finance,what's neu's open price last friday?
+760,e82cb799-a236-400e-99ba-a8d90ca8eff9,test,simple,open,what is an 18 sided shape called?
+761,1084c118-932b-4531-82bd-ddd3a6b196a2,test,simple,finance,can you tell me the opening stock price of kndi on the tuesday from the past week?
+762,3f95b7ca-b18c-4e5a-abae-a6ac3aec43f4,test,simple,movie,when did nightbreed first become available for public viewing?
+763,27a04d4c-c12b-4b61-9ee2-38fd03a684d8,test,simple,finance,can you tell me the closing stock price of expe on the previous trading day?
+764,76480b37-e8b7-405a-aa6d-b9d0671169bc,test,simple,movie,what movie received the best documentary feature accolade at the academy awards in 2016?
+765,0046851e-506f-4925-b769-bda66af48f9e,test,simple,open,can i make cookies in an air fryer?
+766,6ad1e71e-273c-4433-b671-c3beacefd3ad,test,simple,movie,"is louis, martin & michael different originally in french"
+767,251c298e-e240-444d-ade3-426b99cd03b1,test,simple,sports,how many teams make the playoffs in the nba?
+768,209cf78f-9055-432a-838e-76f796e0491b,test,simple,finance,what is the ratio of gb's earnings to its shares?
+769,3fed3a4a-0c61-4815-a6d2-d5e885340c61,test,simple,finance,what was the price of upst at the close of trading on the previous day?
+770,f60a61cd-b5da-49b8-8a04-0344f0b65c5d,test,simple,movie,who made the creative decisions for madea's big happy family?
+771,da48e9e3-f71b-498d-af6b-d0d53dd6930a,test,simple,movie,"during 2015, which movie was awarded the oscar for its visual effects?"
+772,e219064e-e7ec-438a-8328-21e350b908ab,test,simple,finance,can you tell me the opening stock price of landp on the last friday?
+773,87eaafbe-0f2f-4963-8a34-ee2e68beedee,test,simple,music,how many members were there in the beatles?
+774,26f0bdf5-b188-4d90-a3bc-5f823a659d22,test,simple,movie,"when did the movie ""blade runner"" take place?"
+775,e9f38fba-6a7a-4fd9-8195-ddded7b959c9,test,simple,open,what year and month did the civil war begin?
+776,af9d8df2-3f1d-47e3-b6b8-8aaf405463ef,test,simple,movie,what's the worldwide box office revenue for pirates of the caribbean: dead men tell no tales?
+777,45f2ad9e-aca7-41a6-b40f-b164a6489eb7,test,simple,movie,is the business end: violence in cinema the name that this movie was initially released under?
+778,80edf63b-3e26-480b-8acd-14dd05e1e30a,test,simple,music,who is the oldest member of nickelback?
+779,9fdb5678-87f7-4b06-a1a0-dd4afd7b9ce2,test,simple,movie,when did robert vince first come into the world?
+780,9573fc4c-9f7d-49b9-91f8-e2eca3bc0d92,test,simple,movie,do you know the name of the director who directed the pact ii?
+781,57235d9f-2928-4609-aef9-a907fe72ecc2,test,simple,movie,who made the creative decisions for hell swarm?
+782,f08ed2eb-98c6-4feb-b0ea-376bcbb91180,test,simple,finance,what was the price of inta at the end of the day yesterday?
+783,51823757-dcd1-45a6-90e0-74828db179d2,test,simple,movie,"at the oscars, who won best actor in 2000?"
+784,22dc91b7-3632-4ffb-a670-e746af6be10f,test,simple,open,why did miley cyrus decide to shoot flower song in house
+785,48e1e005-bc23-45c2-8069-95092797b53b,test,simple,movie,when did charles jarrott's mother give birth to them?
+786,ca27c390-4687-431e-aa02-4aafecba654c,test,simple,music,who wrote uma thurman?
+787,17099348-627b-4a11-be99-a924b1b7c439,test,simple,finance,what was the volume of trading for krkr on the last trading day?
+788,18b80586-84df-4c04-aa35-16b849977a6d,test,simple,movie,"who played the role of james bond in the film ""skyfall""?"
+789,107653d8-f7a4-421d-ae2f-b854e42a7e02,test,simple,movie,what was the date for the first release of god of thunder?
+790,5886a4db-d131-43c4-bb42-4d164e50cbb6,test,simple,movie,can you tell me if the tournament has another language originally and what that is?
+791,688ce190-86a9-4e4f-9028-e1f1b268d6c9,test,simple,movie,"who played the role of hermione granger in the ""harry potter"" film series?"
+792,4c2f5c48-bb5a-4c74-b07c-5530076aaad6,test,simple,movie,what was the global box office income for hustle & flow?
+793,b87a0564-d778-41db-95ce-fbd3b858eb01,test,simple,finance,what was rxrx's price at the end of the trading session yesterday?
+794,3e2520d5-0631-4a2e-9f7b-fa7775d70029,test,simple,finance,what is the market cap of rmcow?
+795,acb8f3ec-474b-45e1-aea2-c3d8d23910b0,test,simple,open,what show was will smith's start to his career in acting?
+796,6cb3dd7a-400b-4da4-a8af-2bb51385380d,test,simple,finance,what was the peak daily stock price of hour over the past week?
+797,e137ca77-17ab-42a2-9137-859c029f3864,test,simple,movie,what was the initial release date of the book of manning?
+798,7fc281db-b2fc-4dc9-852a-ee6555d997f9,test,simple,movie,what was the global box office revenue for caught up?
+799,e1d8b82d-89fb-4e90-a585-cbe3819afdc7,test,simple,music,who wrote the song this christmas?
+800,c39337bb-0c15-418d-a07b-3aa9b5362891,test,simple,sports,how many nfl teams play in a dome?
+801,96315b04-36ac-42c0-abec-2f3564ca4e04,test,simple,movie,do you know which film won the oscar for the best documentary feature film in 2008?
+802,6e0a95dc-17e2-4902-abe1-564df62c1f64,test,simple,finance,what was the price of nke at the end of the trading session on the last trading day?
+803,403fa4b0-834e-4e4b-b050-594cbf10d340,test,simple,movie,what was the total box office receipts for all the queen's men worldwide?
+804,766f48ad-5bfe-4d10-bda1-f4977859ea35,test,simple,finance,what's forty's earnings per share?
+805,8afb7c54-21de-4dae-9afd-71b317dae885,test,simple,movie,is there an original title before gospel hill?
+806,1bc664e0-1cc7-45f0-93e0-db126627df51,test,simple,movie,which animated movie won the academy award for best animated feature film in 2012?
+807,68261da9-bf1a-4675-b0b8-ffd0c2f0c4c9,test,simple,movie,which movie won the oscar best visual effects in 2006?
+808,971dfeb2-9cbf-4c6f-84fd-b2476a59e640,test,simple,movie,who is the person to win best actor award in 1994?
+809,24df4242-214b-4257-bcca-f1d39ca66630,test,simple,movie,can you tell me the movie that won the oscar for best documentary feature film in 2017
+810,89dc9f26-6fba-4c99-854e-5258ff48d18e,test,simple,finance,can you tell me the opening price of gan for last tuesday?
+811,a313fa3e-e185-4f22-9482-b27426edfa22,test,simple,music,what label is taylor swift signed to?
+812,decd3495-549b-4c60-a5ba-033ea6c712c1,test,simple,music,how many singers do westlife have?
+813,e8fc13a7-82cb-4e76-8851-35d318a66745,test,simple,sports,where will the next fifa world cup final be hosted?
+814,154ea1e5-fb09-427d-8bb3-422df3cdb8b8,test,simple,movie,what was the total box office earnings for the proposal?
+815,7a80e957-5ddf-4af2-ac05-bcaa671b7d9d,test,simple,movie,which film's visual artistry earned it the best visual effects award at the oscars in 2019?
+816,62426f2f-088c-4995-a9e4-e2955f0599a3,test,simple,movie,which movie received the best documentary feature award at the oscars in 2012?
+817,8aa8579b-8fb8-4b4a-bc17-8f7f07e7fb22,test,simple,movie,which animated movie won the academy award for best animated feature film in 2009?
+818,4ba8ccd3-1930-4278-84ff-d64c922e3fab,test,simple,movie,which animated movie was honored with the academy award for best animated feature film in 2012?
+819,c2eb5c86-85f8-482a-b9ff-3466bfad14b7,test,simple,open,on what date did bradley walker tomlin die?
+820,c3806d6a-c766-45fb-830d-d26f3e301f01,test,simple,finance,what is the sales tax in maine?
+821,f9df617d-0815-4116-b345-f90e24b6bceb,test,simple,finance,what was szzl's opening price on the last friday?
+822,a91df871-089c-4b91-9cbb-1110af749b22,test,simple,movie,"who directed bridget jones: the edge of reason, can you tell me?"
+823,3523e3e3-c429-4fb0-a3ab-759342739131,test,simple,finance,what is the total market capitalization of sprc?
+824,a3579f2b-061e-443e-9380-4432dcbeadb5,test,simple,movie,"for song of hiawatha, what was the original language used?"
+825,a56ee77b-bf51-4b70-961a-9d2c6d985c84,test,simple,movie,when did tosca musk come into this world?
+826,520cf206-a6b7-4d78-b6ea-d052f673b3d6,test,simple,movie,are you able to say the movie that won the award for the best documentary feature film in 1996?
+827,563fe6f5-75ac-46c1-875a-64e60b04c7ab,test,simple,movie,how much money did clueless make at the global box office?
+828,a00bb355-d094-41df-a1de-2514e36c5f6e,dev,simple_w_condition,music,how many appearances did gloria estefan make in the superbowl by 2024?
+829,ef5bdf48-aa9a-46e3-ad01-bb52970e4826,dev,simple_w_condition,sports,who were the team that brest played with in their last game in fra-ligue 1?
+830,b6071c8e-b8c7-45d3-b8cf-26c12fe7e8be,dev,simple_w_condition,sports,who was the captain for barcelona in their last appearance in esp-la liga?
+831,bd385252-3db9-4284-a9bc-43bd2a388df2,dev,simple_w_condition,finance,what was the total value of all global hedge fund assets under management in 2023?
+832,c83fca31-17a2-4169-985e-5f686d9a06dc,dev,simple_w_condition,open,how many times has taylor swift won the grammy award for album of the year?
+833,29cfb9ea-9143-435b-ab45-b95279d3d45f,dev,simple_w_condition,finance,which state in usa has the highest gdp per capita?
+834,a4cb51da-26e1-446d-80fa-8833e71db86e,dev,simple_w_condition,sports,which player has the most career wins in the nfl among quarterbacks who have never been to a super bowl?
+835,38e34d1f-4fa7-4762-ba56-abafc79029f2,dev,simple_w_condition,sports,how many championships has lewis hamilton won with mercedes?
+836,a374a29f-b4db-4582-9f19-4006bbc6bb09,dev,simple_w_condition,finance,"on the last day of the previous month, what was the closing stock price of mettler-toledo international?"
+837,df993892-6394-4573-8cbb-88e649bdb062,dev,simple_w_condition,finance,which day this week did nvidia have the highest open price?
+838,bf32cf1a-5448-45ba-bfe2-30da2f090b04,dev,simple_w_condition,sports,who was hawks's opponent on 2023-04-27?
+839,a533c73b-7ab0-45c8-8b8d-7f950cec2ac9,dev,simple_w_condition,movie,can you name a leo dicaprio movie where he can go into dreams?
+840,49fc7d01-4647-44c5-bb0e-8ebb59eb01f4,dev,simple_w_condition,open,how many times has taylor swift won the billboard award for best country artist?
+841,4ac352e4-b8a2-4dd4-b28d-979f82326db6,dev,simple_w_condition,sports,"on 2023-05-12, what was knicks's point total?"
+842,f4a17422-036e-4361-b713-7790a2ed0971,dev,simple_w_condition,open,what is the name used to refer to mount spurr in tanaina?
+843,79e43ec7-73fe-4e37-a379-a7e8eb394f18,dev,simple_w_condition,music,"which iconic guitarist is known for his performance of ""the star-spangled banner"" at woodstock in 2020?"
+844,6a633b79-3bbb-4d60-9955-a0c4c4031d20,dev,simple_w_condition,sports,what's the next game for monaco in fra-ligue 1 and when is it happening?
+845,dfd47dd2-5690-42b6-b668-29a2b930f1d1,dev,simple_w_condition,open,in which city did justin bieber get married?
+846,a1efe1c6-a29e-4a84-bc52-4e58c3b6d8c6,dev,simple_w_condition,sports,what was the location of burnley's most recent eng-premier league game? was it a home game or an away game?
+847,1443794f-87da-4e41-a425-ff08ab1b4640,dev,simple_w_condition,open,who founded rare beauty in 2019?
+848,50f61c3a-b5b7-4a59-b348-dd8077f5820a,test,simple_w_condition,finance,who are the biggest investors in amazon?
+849,67e8c5d4-3606-4928-9324-e487b23425ce,test,simple_w_condition,open,how many times has lady gaga won the academy award for best original song?
+850,25b44b0e-8736-4420-b24b-039b6530d833,test,simple_w_condition,open,what is the local name for mount vesuvius in neapolitan?
+851,dc971b94-404c-4513-b768-c2d962134dfe,test,simple_w_condition,open,how many movies has chris hemsworth played thor in?
+852,5a277848-4caa-4263-bdd7-1cd9abca188d,test,simple_w_condition,finance,what was the volume of apple stock on feb 14 2024
+853,38e707a5-eb26-4bbc-b173-693190e96c17,test,simple_w_condition,open,which year did netflix last raise their subscription prices?
+854,73f3022c-37a9-4998-aee9-da632ebaaed9,test,simple_w_condition,music,what is the name of the album released by adele in 2011?
+855,c5a83340-c95a-4b9d-9470-4f5238b10111,test,simple_w_condition,finance,what was the trading volume of glst on the first trading day of 2024?
+856,20a36253-95e5-4628-a7d9-9b50a3225f71,test,simple_w_condition,movie,what movie was the most profitable that bruce willis was in?
+857,ba32f745-8a9d-45f6-853b-bda8208a253a,test,simple_w_condition,movie,"what actor plays themselves in the movie ""zombieland""?"
+858,61d2ecf4-d32f-4504-8ce4-14ec81214ee7,test,simple_w_condition,sports,what was the outcome of marseille's last match in fra-ligue 1? did they win or lose?
+859,91836bfe-f932-47d4-b1af-1d3c9e626d14,test,simple_w_condition,music,"what album did halsey release in 2017, which included the songs ""now or never"" and ""eyes closed""?"
+860,c43aa75e-bf23-403b-90d1-d1dbd97ca559,test,simple_w_condition,sports,how many football players from alabama were drafted in 2022?
+861,6725c1f2-2e94-4750-b033-8c9536b7dba7,test,simple_w_condition,finance,"on the last trading day, what were the daily low and high of nuw?"
+862,3c2e454d-10a1-40eb-9534-f9440ecc4c3b,test,simple_w_condition,open,what is the most active volcano in the philippines?
+863,3008a669-e457-462b-ae7c-4b91ad9a3ed8,test,simple_w_condition,music,"what album did toby keith release in 1997, which included the songs ""dream walkin'"" and ""tired""?"
+864,d2345f71-6ec1-4017-8a75-40c587accd62,test,simple_w_condition,movie,what was the first movie directed by dito montiel?
+865,da3842b0-0c28-4592-bba6-b138fa77e57e,test,simple_w_condition,sports,where was the 2006 fifa world cup hosted?
+866,78076e80-95ce-450a-a885-1069d640b164,test,simple_w_condition,sports,on which specific date did clermont foot last take the field in fra-ligue 1?
+867,5dccbcb8-28db-4bc8-910b-1e1befea9d4f,test,simple_w_condition,sports,which player has the most career assists in the nhl among players who have never won a scoring title?
+868,e140d349-b0a8-4241-ad19-f6c2851a3013,test,simple_w_condition,open,what is the most popular dog breed for families?
+869,14dd8600-6eea-45f2-9519-c28ec8abb451,test,simple_w_condition,sports,which goalie has the most career wins in the nhl who have never won the vezina trophy?
+870,e0944b12-83d1-46c1-b33c-b228e3ee5b1d,test,simple_w_condition,sports,which team was montpellier's challenge the previous week?
+871,c79be8a4-547c-41e2-b71c-394f1a5bdc79,test,simple_w_condition,finance,"in the past 4 years for apple as a company, which year had the highest gross profit?"
+872,152ac37f-9b4b-4fe9-8df0-1a2bf51a22d2,test,simple_w_condition,movie,who was the lead actor in stranger things in 2024?
+873,b37f5b5c-39e8-49a4-939f-ffdc92967d8e,test,simple_w_condition,movie,what was the first movie to feature a person who can manipulate and control the fabric of reality itself?
+874,a250a5fc-76ed-4de1-8005-b0ac944cc004,test,simple_w_condition,sports,where was the first race of the 2011 f1 season?
+875,9aa48ebe-3609-43b3-a069-f0d7384b97ca,test,simple_w_condition,finance,what was the total value of all exchange-traded funds (etfs) in the united states in 2020?
+876,957ceeb3-8245-4473-a4a3-cb311341919e,test,simple_w_condition,finance,"what was the closing price of bitcoin on february 02, 2023?"
+877,987b6926-4aba-49a2-b120-078ee7030969,test,simple_w_condition,open,"how many grammy awards has adele won for her album ""21""?"
+878,3a6d3f5c-b052-4059-b727-1ffbe7cb2cc1,test,simple_w_condition,sports,can you tell me the opposing side for pacers on 2022-10-14?
+879,e759912c-c7e2-49f3-bf2d-8ff697a144da,test,simple_w_condition,open,where can i get puzzle games for an android?
+880,15bb2294-c07c-4937-8680-fadd56db9aac,test,simple_w_condition,finance,how many ex-dividend date are announced each year by agnc
+881,0d323b1b-17a6-4e1a-8372-f9801813ad3d,test,simple_w_condition,sports,how old is the youngest player for the lakers?
+882,eca41a6c-742e-484d-a851-658a1213c6ff,test,simple_w_condition,movie,"can you name a twilight character who can control and manipulate the elements, including water, fire, earth, and air?"
+883,5ad9d8c7-0b6f-46a8-953a-12d80dcde444,test,simple_w_condition,sports,can you tell me the number of goals villarreal scored in their previous game in esp-la liga?
+884,3fcd37bc-2a2d-4766-aba8-cb9708349c48,test,simple_w_condition,open,who hosted the grammy awards in 2019?
+885,642bbc21-ed9d-42e7-8455-382a6f2b0f08,test,simple_w_condition,sports,which player took home grand slam championship in 2017?
+886,4f723800-fbf5-43ea-a787-bc7d299f6137,test,simple_w_condition,finance,what was the total value of all venture capital investments in the fintech sector in 2022 in the united states?
+887,38d37245-a3f6-4e0a-aae3-0e43c1ddea5a,test,simple_w_condition,music,"what album did lady gaga release in 2009, which included the songs ""bad romance"" and ""telephone""?"
+888,e22c611b-5dc8-4625-91f8-f6982b5dd4aa,test,simple_w_condition,finance,what was the total value of all mergers and acquisitions (m&a) in the healthcare sector in 2020?
+889,a2486535-98e7-4876-9880-80374eac2fa8,test,simple_w_condition,movie,what is a movie to feature a person who can create and control a device that can manipulate the laws of physics?
+890,dbd13568-c057-4d5b-b95d-f9ff7e2dc968,test,simple_w_condition,movie,what was the first movie to be filmed entirely in outer space?
+891,aa29b165-d6ac-423b-88a2-7a6ec06e0273,test,simple_w_condition,sports,what was the goal tally for metz in their most recent game in fra-ligue 1?
+892,a629008d-b67d-4186-b00d-3f7e2f73e5ab,test,simple_w_condition,finance,what was the total value of all mergers and acquisitions (m&a) in the healthcare sector in 2018?
+893,ae621468-7d70-4093-8f78-1af23a30ac7c,test,simple_w_condition,sports,what was the scoring total for boston celtics on 2023-05-29?
+894,0045efd0-3dbe-472a-8678-cdd413e538a6,test,simple_w_condition,movie,who directed the original the italian job?
+895,5a78be85-b713-4ef2-b239-5f1da71c876f,test,simple_w_condition,open,how many times has lady gaga been nominated for an academy award?
+896,bb2a6c28-0a9b-4421-b950-ae72607de6b3,test,simple_w_condition,sports,can you tell me who was the captain of lyon in their recent match in fra-ligue 1?
+897,51330f1a-bf79-4aa8-bc78-1c1ff1cb737d,test,simple_w_condition,sports,did reims play their last fra-ligue 1 game at home or on the road?
+898,e094e08a-851a-4d99-a395-2b88aa9c7846,test,simple_w_condition,sports,which player has the most career wta titles among players who have never won a us open title?
+899,98890ab7-3e71-4e94-8b44-afd672c23662,test,simple_w_condition,sports,which date saw the final game of crystal palace in eng-premier league?
+900,b4f0ad58-e01e-46ae-92b5-38b5106226f9,test,simple_w_condition,sports,can you provide details on the opposing team for paris s-g in their forthcoming match in fra-ligue 1?
+901,c4f62d39-f289-4ab5-9ca7-92e3606f76da,test,simple_w_condition,finance,what is the price of microsoft when they ipo?
+902,27d21faa-dc57-458d-a126-847b1748e4c0,test,simple_w_condition,sports,which player has the most career passing tds in the nfl among players who have never won a super bowl?
+903,2e240598-6328-47a7-ab04-e32bc1504507,test,simple_w_condition,finance,what was the total amount of venture capital investment in renewable energy startups in the united states during 2022?
+904,98d34d75-f4cd-40c3-9f95-58a21714d4d9,test,simple_w_condition,sports,which player has the most career passing yards in the nfl among players who have never won a championship?
+905,1015c11e-ebfb-44aa-8dc1-7d8742b2feca,test,simple_w_condition,sports,what school won the women's gymnastics ncaa championship in 2022?
+906,6707548c-f697-48f9-8e8b-c1bc642ea02f,test,simple_w_condition,finance,what was the total value of all exchange-traded funds (etfs) in the global market in 2022?
+907,9c3cbff7-32ab-41ee-a41a-ddf3b8ef5c6b,test,simple_w_condition,open,how many times has lady gaga been credited with an acting role?
+908,b0bd7eef-2016-4360-836d-c229b1e8cdc5,test,simple_w_condition,music,what is the name of taylor swift's debut album released in the 2000s?
+909,08ba2a01-0d55-43ad-89c7-ebf5c3e04602,test,simple_w_condition,sports,what was the date of the last time metz competed in fra-ligue 1?
+910,00b7ce03-bf1a-4a99-8775-8ef75d68c843,test,simple_w_condition,movie,what was the first movie to feature a person who can control the weather?
+911,b710954d-3bba-4f38-9b91-9e0ce6b68712,test,simple_w_condition,sports,which player has the most career assists in the nba among players who have never been named to an all-star game?
+912,1f772c19-42f8-4df7-9e5a-1a880135ba7c,test,simple_w_condition,open,what is chris evans net worth 2023?
+913,23a3e1ff-dcb6-4c59-873c-6a1f7b12cbe4,test,simple_w_condition,sports,did nice play their last fra-ligue 1 game on home soil or on foreign soil?
+914,b0478535-e280-4360-b893-ad0c9a0c40a8,test,simple_w_condition,open,how many movies has jennifer lawrence been in since 2015?
+915,22c133fc-5570-4a1d-aa8a-5c37164bf577,test,simple_w_condition,movie,what is the highest-grossing film that was rated r?
+916,ab847293-4755-473e-950c-70564b1d1b0a,test,simple_w_condition,finance,what was the total value of all exchange-traded funds (etfs) in the united states in 2021?
+917,08e48056-1191-42d4-a5d0-0d39acce629a,test,simple_w_condition,finance,what was the total amount of assets under management (aum) by hedge funds in the united states as of november 2017?
+918,639bbb5a-6ebe-4a93-a8cd-504277c434b5,test,simple_w_condition,open,what is the native name of mount elbrus in kabardian?
+919,084af7c7-3f1f-4ce7-8933-46016c69e141,test,simple_w_condition,sports,how many goals did barcelona put the ball in the back of the net last week?
+920,7752219e-72eb-44c7-bf83-a52a00c7b5da,test,simple_w_condition,music,how many number one hit songs does lady gaga have?
+921,f5b05e1c-d861-4d49-aedc-8c6ea932ee07,test,simple_w_condition,sports,what was clermont foot's score last week?
+922,4633c075-9828-4fad-9251-ba5302fea523,test,simple_w_condition,finance,how much was the last dividend from investcorp india acquisition corp. warrant?
+923,30e58a49-8505-40c3-bc20-8f1853041b62,test,simple_w_condition,open,when was chatgpt released initially?
+924,fca645aa-76d6-4dde-a948-de3c2c43ae33,test,simple_w_condition,sports,what was the final win-loss result of cádiz's most recent match in esp-la liga?
+925,0d862391-3ab9-4049-a722-50c9d940d171,test,simple_w_condition,open,what is the name of dolly parton's non-profit organization?
+926,68474c8c-a7bf-49f1-bcbe-a7bbda5c774d,test,simple_w_condition,open,what country are pandas native to?
+927,395a398a-87a7-4557-911b-e85f82fb900a,test,simple_w_condition,sports,"in their last league match, how did granada perform in terms of wins and losses?"
+928,907fcce8-e2f3-4d17-95a8-e883b7dfec9f,test,simple_w_condition,movie,what fast and furious movie was paul walker's last?
+929,7025d79d-3af3-4d54-9561-5e04c0aca271,test,simple_w_condition,movie,what car did roman pearce drive in the second fast and furious movie?
+930,a957e475-ac26-42c5-9687-89ed07d61794,test,simple_w_condition,finance,how many shares of united rentals stock can i buy with $100?
+931,b0343db5-2516-45a6-8bf1-69c8e4d7f03f,test,simple_w_condition,finance,what is currently the world’s leading finance news website?
+932,20cd320e-67d2-4e5e-86eb-3e592d37bd9a,test,simple_w_condition,sports,can you tell me the number of goals lens scored in their previous game in fra-ligue 1?
+933,5b10bc83-e7a0-4883-a54a-ec5582db700d,test,simple_w_condition,movie,"in 2021, what was the most popular horror movie?"
+934,9b66e82d-9c5c-4b16-b97a-5e13e1a9d9d1,test,simple_w_condition,music,"what album did kendrick lamar release in 2012, which included the songs ""swimming pools (drank)"" and ""bitch, don't kill my vibe""?"
+935,d7c97165-ee3c-4481-8dfb-7efcdc9ddf34,test,simple_w_condition,music,who was the lead singer of pink floyd in 1991?
+936,6592cf9e-13cb-4be4-9548-1f3be30764ec,test,simple_w_condition,music,"what album did outkast release in 2000, which included the songs ""ms. jackson"" and ""so fresh, so clean""?"
+937,dad08b92-d379-4130-98e7-fa0195c99348,test,simple_w_condition,open,what is the name of the qing dynasty's final ruler?
+938,a9fe6993-9252-40eb-94be-b7ec56a18790,test,simple_w_condition,sports,who was the leader for the team of toulouse in their last fra-ligue 1 game?
+939,08cf271b-b462-439c-bdb9-43c73375ac5f,test,simple_w_condition,movie,who had the most lines in all of the star wars movies?
+940,249f3e3f-b42c-45c4-bd59-cb82da716a18,test,simple_w_condition,music,was the song winter wonderland released prior to 2018?
+941,ade2500a-748e-4e74-9ee2-ed64b81d444f,test,simple_w_condition,music,kendrick lamar won a pulitzer prize in 2018. which 2017 album of his won this award?
+942,68e0b964-b3e8-4eae-a2fb-833af89cca4e,test,simple_w_condition,finance,what is the closing price of apple on the day the ipo?
+943,22be687a-fe74-4c3d-825d-1e2b3c71bd6d,test,simple_w_condition,sports,what's the date of villarreal's upcoming game in esp-la liga?
+944,8c88c112-e402-4c10-8010-26981b66b988,test,simple_w_condition,sports,which nba team won the finals in 2015?
+945,7e54d1e6-c907-4d16-b746-85baf3eb3908,test,simple_w_condition,music,"what album did garth brooks release in 1997, which included the songs ""in another's eyes"" and ""cowboy cadillac""?"
+946,9b28300a-7822-407b-8517-d3c8a96591bf,test,simple_w_condition,sports,who has the most career f1 starts among drivers that have never won a race?
+947,47b81d91-3151-4fad-b3e4-08e6fc21438d,test,simple_w_condition,sports,what team will everton go head-to-head against in eng-premier league in their next league match?

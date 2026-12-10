@@ -1,0 +1,14 @@
+{
+  "total_questions": 948,
+  "dev_questions": 160,
+  "test_questions": 788,
+  "chunk_words": 150,
+  "chunk_overlap": 30,
+  "top_k_pool": 20,
+  "avg_pages_per_query": 5.0,
+  "avg_chunks_per_query": 38.3,
+  "median_chunks_per_query": 37.0,
+  "min_chunks_per_query": 1,
+  "max_chunks_per_query": 105,
+  "overall_answer_in_pool_pct": 19.62
+}
